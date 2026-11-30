@@ -1,0 +1,28 @@
+{
+ "start": {
+  "loadavg1": 2.29,
+  "loadavg5": 4.21,
+  "loadavg15": 8.98,
+  "other_heavy": [
+   "2633077:soffice.bin:88%:90MB:0s",
+   "2633013:pytest:49%:94MB:2s",
+   "1592668:herdr:16%:32MB:12426s",
+   "1607043:herdr:9%:15MB:11306s",
+   "1620741:omp:6%:1081MB:10450s"
+  ],
+  "other_cpu_pct_sum": 169.3
+ },
+ "end": {
+  "loadavg1": 2.42,
+  "loadavg5": 4.21,
+  "loadavg15": 8.95,
+  "other_heavy": [
+   "2633086:soffice.bin:70%:388MB:3s",
+   "2633013:pytest:17%:94MB:5s",
+   "1592668:herdr:16%:32MB:12430s",
+   "1607043:herdr:9%:15MB:11309s",
+   "1620741:omp:6%:1081MB:10454s"
+  ],
+  "other_cpu_pct_sum": 118.9
+ }
+}

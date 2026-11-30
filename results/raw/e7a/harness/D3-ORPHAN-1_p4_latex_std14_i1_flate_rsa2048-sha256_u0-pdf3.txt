@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ORPHAN-1_p4_latex_std14_i1_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=29463
+verify_and_extract=OK pages=4 signature_valid=true message_digest=f02b78b1722c7f715ecf1752ebbcc75cae2b285ac969cafbfb5f3b02ea8e2d3b
+page[0].chars=642
+page[1].chars=719
+page[2].chars=727
+page[3].chars=716
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

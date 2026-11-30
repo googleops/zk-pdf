@@ -1,0 +1,5 @@
+pdf_path: /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d1/p1_chromium_std14_i0_flate_rsa2048-sha256_u0.pdf
+page: 0
+substring: Northbridge University
+offset: 0
+{"cycles":4508118,"proof_bytes":1477354,"prove_s":225.172406836,"verify_s":0.098061052}

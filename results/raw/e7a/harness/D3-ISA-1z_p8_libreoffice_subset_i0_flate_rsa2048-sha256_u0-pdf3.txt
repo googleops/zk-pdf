@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-ISA-1z_p8_libreoffice_subset_i0_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=276489
+verify_and_extract=OK pages=8 signature_valid=true message_digest=dc85a2e0ba185fc993f7e048e8855e12eff7b4688249746bb83148984fcb23e0
+page[0].chars=663
+page[1].chars=707
+page[2].chars=725
+page[3].chars=748
+page[4].chars=742
+page[5].chars=713
+page[6].chars=725
+page[7].chars=729
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-ISA-1z_p4_latex_std14_i1_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=29734
+verify_and_extract=OK pages=4 signature_valid=true message_digest=d20cecb949d8e818b977ce8130b1531392690187e4e0657920f92d28ed07403a
+page[0].chars=642
+page[1].chars=719
+page[2].chars=727
+page[3].chars=716
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

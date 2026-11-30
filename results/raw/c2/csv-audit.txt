@@ -1,0 +1,10 @@
+timestamp: 2026-11-29T00:18:00+00:00 (after stopping the 48/20-worker queues)
+file: results/raw/c2/c2-runs.csv
+rows: 31426 data rows, 17 fields each
+field-count corrupt rows dropped: 0
+partial run groups (rows without an exit_code row) dropped: 0
+failed run records retained: 6 (exit 101 x4, exit 137 x2 = OOM-killed 48-worker queue)
+note: failed runs are not counted as valid; c2_run.py retries them because `done` only contains
+      exit_code==0 rows. No successful run was repeated.
+final: 35937 rows, 898 run groups, 0 corrupt rows, 0 partial groups; exit codes 0=864,
+124=34 (host_timeout), 101=5, 137=2 (OOM-killed 48-worker queue).

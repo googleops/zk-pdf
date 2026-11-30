@@ -1,0 +1,24 @@
+{
+ "start": {
+  "loadavg1": 6.19,
+  "loadavg5": 15.55,
+  "loadavg15": 13.08,
+  "other_heavy": [
+   "1592668:herdr:14%:42MB:7246s",
+   "1607043:herdr:9%:15MB:6126s",
+   "1620741:omp:6%:725MB:5271s"
+  ],
+  "other_cpu_pct_sum": 28.7
+ },
+ "end": {
+  "loadavg1": 6.01,
+  "loadavg5": 15.36,
+  "loadavg15": 13.03,
+  "other_heavy": [
+   "1592668:herdr:14%:42MB:7250s",
+   "1607043:herdr:9%:15MB:6130s",
+   "1620741:omp:6%:725MB:5275s"
+  ],
+  "other_cpu_pct_sum": 28.8
+ }
+}

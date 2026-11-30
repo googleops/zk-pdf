@@ -1,0 +1,7 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SWA-2_p2_chromium_subset_i5_flate_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=151790
+verify_and_extract=OK pages=2 signature_valid=true message_digest=042196db511ee2e3789f50cbcbe28e2473633c1ecaa12f9cdb7fd022394a0db9
+page[0].chars=668
+page[1].chars=710
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

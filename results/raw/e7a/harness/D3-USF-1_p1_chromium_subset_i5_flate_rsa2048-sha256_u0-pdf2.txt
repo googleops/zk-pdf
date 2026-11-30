@@ -1,0 +1,6 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-USF-1_p1_chromium_subset_i5_flate_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=122659
+verify_and_extract=OK pages=1 signature_valid=true message_digest=60e5bd18b92eea9bac2e7436921159e964d4ff41c7b088bc4b243f9d7582e7e0
+page[0].chars=661
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

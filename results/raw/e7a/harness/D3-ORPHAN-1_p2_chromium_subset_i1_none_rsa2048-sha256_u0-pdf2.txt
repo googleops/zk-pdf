@@ -1,0 +1,7 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ORPHAN-1_p2_chromium_subset_i1_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=323762
+verify_and_extract=OK pages=2 signature_valid=true message_digest=42039a18dcae1305312e70543e16c4535f2d2d6240d09cba3d695cdac6816069
+page[0].chars=658
+page[1].chars=761
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

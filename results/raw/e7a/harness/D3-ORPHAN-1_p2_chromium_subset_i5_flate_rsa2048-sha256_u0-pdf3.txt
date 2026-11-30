@@ -1,0 +1,7 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ORPHAN-1_p2_chromium_subset_i5_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=152025
+verify_and_extract=OK pages=2 signature_valid=true message_digest=40262a4a651d89d9a3a0551febd61bc9ed4262b4094d681533c392c80dcaf64b
+page[0].chars=668
+page[1].chars=710
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SWA-1_p4_chromium_std14_i1_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=216764
+verify_and_extract=OK pages=4 signature_valid=true message_digest=65c29b7a413f4de038252a813d68500f25d5819dd7aff1e8a41dfcf2c41e181a
+page[0].chars=636
+page[1].chars=731
+page[2].chars=740
+page[3].chars=717
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

@@ -1,0 +1,21 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-HR1_p16_chromium_subset_i1_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=529761
+verify_and_extract=OK pages=16 signature_valid=true message_digest=391281c0e3432fa11f245ddbcdda98c47d34c26b2f23391aea3a2ac1f91cf811
+page[0].chars=653
+page[1].chars=709
+page[2].chars=721
+page[3].chars=725
+page[4].chars=740
+page[5].chars=730
+page[6].chars=722
+page[7].chars=730
+page[8].chars=727
+page[9].chars=733
+page[10].chars=719
+page[11].chars=732
+page[12].chars=735
+page[13].chars=744
+page[14].chars=768
+page[15].chars=752
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

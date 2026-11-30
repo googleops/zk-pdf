@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-R1_p4_latex_std14_i5_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=145179
+verify_and_extract=OK pages=4 signature_valid=true message_digest=9fe7e2b7dc8fb4fb58af82afbbe31c61133b05ce8ba2b41bbbd237cf63a4b33f
+page[0].chars=646
+page[1].chars=708
+page[2].chars=748
+page[3].chars=762
+match_offset=756
+verify_text=OK substring_matches=true signature_valid=true

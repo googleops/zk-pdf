@@ -1,0 +1,11 @@
+pdf_path: /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-H1_p1_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf
+page: 0
+substring: FAKEGPA400
+offset: 638
+Program executed successfully.
+Substring matches: true
+Message digest hash: 0x154af957e7c4f3e75e3bc9d3182a2a58eb98687113c02a3a5aedede5c92aa18e
+Signer key hash: 0xad12b7cedbe774d4777ee1236b21e3f7590bd9836a12c1c4c842d84a2b00bd1a
+Substring hash: 0xf5ff1fd28a8053a05411320de44e3231bb01c4d6e7cbd97109d52d46bedaa459
+Nullifier: 0xb0e65b97d5102425736f89b40a7492031170d11d2a24967e199d41896d49b263
+Number of cycles: 14121274

@@ -1,0 +1,9 @@
+requested_feature,status,source,note
+chars_extracted,available,native extract page texts already written for c2-claims,sum of characters over extracted pages; no new run
+glyph_count,proxy,native extract page texts,count of non-whitespace characters; not a font glyph-program count
+num_distinct_fonts,proxy,D2 manifest fonts_embedded,"number of embedded fonts, not distinct font programs by name"
+has_Type0/CID font,GAP,not in raw CSV or D2 manifest,would require parsing /Subtype /Type0 in the PDF font dictionaries; not regenerated
+CMap/ToUnicode size,GAP,not in raw CSV or D2 manifest,"text-cmap-parse region alone spans 0-22,326,750,048 cycles (median 62,271,637); this missing feature is the likely residual driver"
+content stream compressed bytes,available,D2 manifest content_stream_compressed_bytes,first content stream
+content stream decompressed bytes,available,D2 manifest content_stream_inflated_bytes,first content stream
+num_content_streams,GAP / proxy,not in D2 manifest; pages used as proxy,"num_streams counts all streams, not content streams"

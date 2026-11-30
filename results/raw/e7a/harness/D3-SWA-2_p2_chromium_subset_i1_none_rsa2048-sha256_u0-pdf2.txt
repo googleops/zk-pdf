@@ -1,0 +1,7 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SWA-2_p2_chromium_subset_i1_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=323527
+verify_and_extract=OK pages=2 signature_valid=true message_digest=3ecd9874b31cd015a1b76724c746e7b5a9dc2d03296ed50cc631c8d4e4e6b8b0
+page[0].chars=658
+page[1].chars=761
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

@@ -1,0 +1,11 @@
+corpus,source,category,count
+D1,spdf,accept,300
+D1,zkpdf,supported,300
+D2,spdf,accept,126
+D2,spdf,claim_mismatch,23
+D2,spdf,no_c2_claim,22
+D2,zkpdf,extract_error,11
+D2,zkpdf,extract_parse,9
+D2,zkpdf,signature_error,2
+D2,zkpdf,supported,149
+D2,spdf_diag,"text_S=0,ann=0,ws=1",23

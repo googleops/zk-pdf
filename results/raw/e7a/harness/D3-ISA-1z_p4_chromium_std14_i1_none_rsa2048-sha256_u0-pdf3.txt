@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-ISA-1z_p4_chromium_std14_i1_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=217267
+verify_and_extract=OK pages=4 signature_valid=true message_digest=b400c237598aeb713e39646401a1ffdeee94caf069eafdb4a350c4792a656b9a
+page[0].chars=636
+page[1].chars=731
+page[2].chars=740
+page[3].chars=717
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

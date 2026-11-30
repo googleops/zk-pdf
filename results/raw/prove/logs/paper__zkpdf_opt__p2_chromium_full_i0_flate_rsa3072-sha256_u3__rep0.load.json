@@ -1,0 +1,18 @@
+{
+ "start": {
+  "timestamp": "2026-11-29T06:12:17+00:00",
+  "mem_available_gib": 120.22,
+  "loadavg1": 0.75,
+  "loadavg5": 16.28,
+  "loadavg15": 29.38,
+  "heavy_processes": []
+ },
+ "end": {
+  "timestamp": "2026-11-29T06:46:19+00:00",
+  "mem_available_gib": 120.3,
+  "loadavg1": 0.8,
+  "loadavg5": 18.0,
+  "loadavg15": 30.75,
+  "heavy_processes": []
+ }
+}

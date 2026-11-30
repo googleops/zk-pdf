@@ -1,0 +1,17 @@
+diff --git a/circuits/script/Cargo.toml b/circuits/script/Cargo.toml
+index 615e53c..8c053b7 100644
+--- a/circuits/script/Cargo.toml
++++ b/circuits/script/Cargo.toml
+@@ -21,7 +21,11 @@ name = "prover"
+ path = "src/bin/prover.rs"
+ 
+ [dependencies]
+-sp1-sdk = "5.0.0"
++# P1 E2: the default SP1 5.0.x wrap runs gnark through Docker (sp1-recursion-gnark-ffi without
++# its `native` feature panics with "Failed to run `docker info`" when the daemon is not reachable).
++# `native-gnark` links the Go prover built by the crate's build script instead. Host-only change:
++# the guest program (ELF, vkey) is identical to the pristine build.
++sp1-sdk = { version = "5.0.0", features = ["native-gnark"] }
+ serde_json = { version = "1.0", default-features = false, features = ["alloc"] }
+ serde = { version = "1.0.200", default-features = false, features = ["derive"] }
+ clap = { version = "4.0", features = ["derive", "env"] }

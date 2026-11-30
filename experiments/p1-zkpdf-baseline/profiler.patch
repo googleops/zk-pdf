@@ -1,0 +1,446 @@
+diff --git a/circuits/program/src/main.rs b/circuits/program/src/main.rs
+index 2efe1ef..3664d66 100644
+--- a/circuits/program/src/main.rs
++++ b/circuits/program/src/main.rs
+@@ -8,12 +8,30 @@ use zkpdf_lib::{
+ };
+ 
+ pub fn main() {
++    ct_start("io-read");
+     let input = sp1_zkvm::io::read::<PDFCircuitInput>();
++    ct_end("io-read");
++
++    ct_start("verify-total");
+     let output = verify_pdf_claim(input).unwrap_or_else(|_| PDFCircuitOutput::failure());
++    ct_end("verify-total");
++
++    ct_start("commit");
+     let public_values: PublicValuesStruct = output.into();
+     let bytes = PublicValuesStruct::abi_encode(&public_values);
+ 
+     // Commit to the public values of the program. The final proof will have a commitment to all the
+     // bytes that were committed to.
+     sp1_zkvm::io::commit_slice(&bytes);
++    ct_end("commit");
++}
++
++// P1 profiler (experiment E3): SP1 cycle-tracker report markers. Each marker is one write
++// syscall to fd 1 (stdout) carrying the whole line, which is what sp1-core-executor parses.
++fn ct_start(name: &str) {
++    sp1_zkvm::io::write(1, format!("cycle-tracker-report-start: {name}\n").as_bytes());
++}
++
++fn ct_end(name: &str) {
++    sp1_zkvm::io::write(1, format!("cycle-tracker-report-end: {name}\n").as_bytes());
+ }
+diff --git a/circuits/script/src/bin/main.rs b/circuits/script/src/bin/main.rs
+index c7ce85f..8ccb84b 100644
+--- a/circuits/script/src/bin/main.rs
++++ b/circuits/script/src/bin/main.rs
+@@ -113,6 +113,16 @@ fn main() {
+         );
+         println!("Nullifier: 0x{}", hex::encode(decoded.nullifier.as_slice()));
+         println!("Number of cycles: {}", report.total_instruction_count());
++        // P1 profiler (experiment E3): per-region cycles accumulated by the executor from the
++        // guest's `cycle-tracker-report-start/end` markers, one line per region.
++        let mut regions: Vec<(&String, &u64)> = report.cycle_tracker.iter().collect();
++        regions.sort();
++        for (name, cycles) in regions {
++            println!(
++                "cycle-tracker-report: {name} cycles={cycles} invocations={}",
++                report.invocation_tracker.get(name).copied().unwrap_or(0)
++            );
++        }
+     } else {
+         // Setup the program for proving.
+         let (pk, vk) = client.setup(ZKPDF_ELF);
+diff --git a/pdf-utils/extractor/src/font.rs b/pdf-utils/extractor/src/font.rs
+index 6f9425c..6a4d92d 100644
+--- a/pdf-utils/extractor/src/font.rs
++++ b/pdf-utils/extractor/src/font.rs
+@@ -2,7 +2,7 @@ use std::collections::HashMap;
+ 
+ use crate::{
+     cmap::parse_cmap,
+-    handle_stream_filters,
++    handle_stream_filters_labeled,
+     types::{PdfError, PdfFont, PdfObj},
+ };
+ 
+@@ -101,11 +101,12 @@ pub fn collect_fonts_from_resources(
+                     if let Some(PdfObj::Stream(tu_stream)) = objects.get(tu_ref) {
+                         let cmap_bytes = if let Some(filter) = tu_stream.dict.get("Filter") {
+                             let mut temp_vecs: Vec<Vec<u8>> = Vec::new();
+-                            handle_stream_filters(
++                            handle_stream_filters_labeled(
+                                 filter,
+                                 &tu_stream.data,
+                                 decompress,
+                                 &mut temp_vecs,
++                                "font",
+                             )?;
+                             if !temp_vecs.is_empty() {
+                                 temp_vecs.remove(0)
+@@ -115,7 +116,7 @@ pub fn collect_fonts_from_resources(
+                         } else {
+                             tu_stream.data.clone()
+                         };
+-                        to_uni_map = Some(parse_cmap(&cmap_bytes));
++                        to_uni_map = Some(ct_report!("text-cmap-parse", parse_cmap(&cmap_bytes)));
+                     }
+                 }
+ 
+diff --git a/pdf-utils/extractor/src/lib.rs b/pdf-utils/extractor/src/lib.rs
+index b088010..e8e26f4 100644
+--- a/pdf-utils/extractor/src/lib.rs
++++ b/pdf-utils/extractor/src/lib.rs
+@@ -1,3 +1,62 @@
++// ---------------------------------------------------------------------------
++// SP1 cycle-tracker markers (P1 profiler patch, experiment E3; see
++// experiments/p1-zkpdf-baseline/profiler.patch).
++//
++// sp1-core-executor 5.x intercepts every write to fd 1 whose whole payload is
++// `cycle-tracker-report-start: NAME` or `cycle-tracker-report-end: NAME` and accumulates the
++// cycles between the two markers per NAME in ExecutionReport::cycle_tracker. The markers only
++// exist in a zkVM build (`target_os = "zkvm"`); native builds and the wasm bindings are unchanged.
++// ---------------------------------------------------------------------------
++#[cfg(target_os = "zkvm")]
++fn ct_marker(line: String) {
++    use std::io::Write;
++    let _ = std::io::stdout().write_all(line.as_bytes());
++}
++
++// Region around an expression: `ct_report!("name", call(args))`.
++#[cfg(target_os = "zkvm")]
++macro_rules! ct_report {
++    ($name:expr, $body:expr) => {{
++        crate::ct_marker(format!("cycle-tracker-report-start: {}\n", $name));
++        let ct_result = $body;
++        crate::ct_marker(format!("cycle-tracker-report-end: {}\n", $name));
++        ct_result
++    }};
++}
++// Open-ended region: ct_start!("name") ... ct_end!("name") (same name, same function body).
++#[cfg(target_os = "zkvm")]
++macro_rules! ct_start {
++    ($name:expr) => {
++        crate::ct_marker(format!("cycle-tracker-report-start: {}\n", $name))
++    };
++}
++#[cfg(target_os = "zkvm")]
++macro_rules! ct_end {
++    ($name:expr) => {
++        crate::ct_marker(format!("cycle-tracker-report-end: {}\n", $name))
++    };
++}
++
++#[cfg(not(target_os = "zkvm"))]
++macro_rules! ct_report {
++    ($name:expr, $body:expr) => {{
++        let _ = $name;
++        $body
++    }};
++}
++#[cfg(not(target_os = "zkvm"))]
++macro_rules! ct_start {
++    ($name:expr) => {{
++        let _ = $name;
++    }};
++}
++#[cfg(not(target_os = "zkvm"))]
++macro_rules! ct_end {
++    ($name:expr) => {{
++        let _ = $name;
++    }};
++}
++
+ pub mod parser_utils;
+ pub mod types;
+ 
+@@ -48,8 +107,9 @@ pub fn extract_text_from_page(
+     _objects: &HashMap<(u32, u16), PdfObj>,
+ ) -> String {
+     let mut output = String::new();
+-    let tokens = parse_content_tokens(&page.content_streams.concat());
++    let tokens = ct_report!("text-tokenize", parse_content_tokens(&page.content_streams.concat()));
+     let mut visited = HashSet::new();
++    ct_start!("text-decode");
+     extract_from_tokens(
+         &tokens,
+         &page.fonts,
+@@ -58,12 +118,14 @@ pub fn extract_text_from_page(
+         _objects,
+         &mut visited,
+     );
+-    output
++    let text = output
+         .lines()
+         .map(|l| l.split_whitespace().collect::<Vec<_>>().join(" "))
+         .filter(|l| !l.is_empty())
+         .collect::<Vec<_>>()
+-        .join("\n")
++        .join("\n");
++    ct_end!("text-decode");
++    text
+ }
+ 
+ // Use a recursive function to traverse the Pages tree
+@@ -269,7 +331,8 @@ fn process_page_dict(
+         }
+     }
+ 
+-    let fonts_map = collect_fonts_from_resources(resources_dict, objects, decompress)?;
++    let fonts_map =
++        ct_report!("text-fonts-page", collect_fonts_from_resources(resources_dict, objects, decompress))?;
+     result.push(PageContent {
+         content_streams,
+         fonts: fonts_map,
+@@ -309,7 +372,8 @@ fn process_page_stream(
+         content_streams.push(page_stream.data.clone());
+     }
+ 
+-    let fonts_map = collect_fonts_from_resources(resources_dict, objects, decompress)?;
++    let fonts_map =
++        ct_report!("text-fonts-page", collect_fonts_from_resources(resources_dict, objects, decompress))?;
+     result.push(PageContent {
+         content_streams,
+         fonts: fonts_map,
+@@ -318,17 +382,33 @@ fn process_page_stream(
+     Ok(())
+ }
+ 
++/// Decode a Flate stream for a page content stream (cycle-tracker label "content").
+ pub fn handle_stream_filters(
+     filter_obj: &PdfObj,
+     data: &[u8],
+     decompress: &dyn Fn(&[u8]) -> Result<Vec<u8>, PdfError>,
+     output_streams: &mut Vec<Vec<u8>>,
++) -> Result<(), PdfError> {
++    handle_stream_filters_labeled(filter_obj, data, decompress, output_streams, "content")
++}
++
++/// Same as [`handle_stream_filters`]; `label` names the cycle-tracker region
++/// (`inflate-<label>`) so that page content, form XObject and font (ToUnicode) inflates are
++/// told apart.
++fn handle_stream_filters_labeled(
++    filter_obj: &PdfObj,
++    data: &[u8],
++    decompress: &dyn Fn(&[u8]) -> Result<Vec<u8>, PdfError>,
++    output_streams: &mut Vec<Vec<u8>>,
++    label: &str,
+ ) -> Result<(), PdfError> {
+     match filter_obj {
+         PdfObj::Name(name) => {
+             if name == "FlateDecode" || name == "Flate" {
+                 // Single Flate decode
+-                let decompressed = decompress(data).map_err(|_| PdfError::DecompressionError)?;
++                let decompressed =
++                    ct_report!(format!("inflate-{}", label), decompress(data))
++                        .map_err(|_| PdfError::DecompressionError)?;
+                 output_streams.push(decompressed);
+             } else {
+                 // Unsupported single filter
+@@ -338,7 +418,7 @@ pub fn handle_stream_filters(
+         PdfObj::Array(filters) => {
+             // If multiple filters, handle only simplest case: a single Flate filter in array
+             if filters.len() == 1 {
+-                return handle_stream_filters(&filters[0], data, decompress, output_streams);
++                return handle_stream_filters_labeled(&filters[0], data, decompress, output_streams, label);
+             } else {
+                 return Err(PdfError::ParseError("Multiple filters not supported"));
+             }
+@@ -376,6 +456,7 @@ pub fn parse_pdf(data: &[u8]) -> Result<(Vec<PageContent>, HashMap<(u32, u16), P
+         }
+     }
+ 
++    ct_start!("pdf-parse-objects");
+     loop {
+         parser.skip_whitespace_and_comments();
+         if parser.pos >= parser.len {
+@@ -530,7 +611,9 @@ pub fn parse_pdf(data: &[u8]) -> Result<(Vec<PageContent>, HashMap<(u32, u16), P
+                         if let (Some(PdfObj::Number(first)), Some(PdfObj::Number(n))) =
+                             (stream_obj.dict.get("First"), stream_obj.dict.get("N"))
+                         {
+-                            if let Ok(decompressed) = decompress_to_vec_zlib(&stream_obj.data) {
++                            if let Ok(decompressed) =
++                                ct_report!("inflate-objstm", decompress_to_vec_zlib(&stream_obj.data))
++                            {
+                                 parse_obj_stream(
+                                     &decompressed,
+                                     *first as usize,
+@@ -628,12 +711,17 @@ pub fn parse_pdf(data: &[u8]) -> Result<(Vec<PageContent>, HashMap<(u32, u16), P
+         _ => return Err(PdfError::ParseError("Catalog object is not a dictionary")),
+     };
+ 
++    ct_end!("pdf-parse-objects");
++
+     let mut result = Vec::new();
+ 
+     if pages_obj_id != (0, 0) {
+-        traverse_pages(pages_obj_id, &objects, None, &mut result, &|bytes| {
+-            decompress_to_vec_zlib(bytes).map_err(|_| PdfError::DecompressionError)
+-        })?;
++        ct_report!(
++            "pdf-page-tree",
++            traverse_pages(pages_obj_id, &objects, None, &mut result, &|bytes| {
++                decompress_to_vec_zlib(bytes).map_err(|_| PdfError::DecompressionError)
++            })
++        )?;
+     } else {
+         return Err(PdfError::ParseError(
+             "Pages object embedded in catalog is not supported",
+@@ -919,7 +1007,7 @@ fn extract_from_tokens(
+                                                 if let Some(filter_obj) = xf.dict.get("Filter") {
+                                                     let mut decompressed_holder: Vec<Vec<u8>> =
+                                                         Vec::new();
+-                                                    match handle_stream_filters(
++                                                    match handle_stream_filters_labeled(
+                                                         filter_obj,
+                                                         &xf.data,
+                                                         &|bytes_to_decompress| {
+@@ -931,6 +1019,7 @@ fn extract_from_tokens(
+                                                             })
+                                                         },
+                                                         &mut decompressed_holder,
++                                                        "form",
+                                                     ) {
+                                                         Ok(_)
+                                                             if !decompressed_holder.is_empty() =>
+@@ -959,11 +1048,13 @@ fn extract_from_tokens(
+                                                 }
+ 
+                                                 if should_recurse {
+-                                                    let nested_tokens =
+-                                                        parse_content_tokens(&form_content_bytes);
++                                                    let nested_tokens = ct_report!(
++                                                        "text-tokenize-form",
++                                                        parse_content_tokens(&form_content_bytes)
++                                                    );
+ 
+                                                     let form_fonts =
+-                                                        match collect_fonts_from_resources(
++                                                        match ct_report!("text-fonts-form", collect_fonts_from_resources(
+                                                             form_specific_resources,
+                                                             objects,
+                                                             &|b| {
+@@ -973,7 +1064,7 @@ fn extract_from_tokens(
+                                                                     },
+                                                                 )
+                                                             },
+-                                                        ) {
++                                                        )) {
+                                                             Ok(ff) => ff,
+                                                             Err(_e) => HashMap::new(),
+                                                         };
+diff --git a/pdf-utils/signature-validator/src/lib.rs b/pdf-utils/signature-validator/src/lib.rs
+index f947cf5..b6def1d 100644
+--- a/pdf-utils/signature-validator/src/lib.rs
++++ b/pdf-utils/signature-validator/src/lib.rs
+@@ -1,3 +1,36 @@
++// ---------------------------------------------------------------------------
++// SP1 cycle-tracker markers (P1 profiler patch, experiment E3; see
++// experiments/p1-zkpdf-baseline/profiler.patch).
++//
++// sp1-core-executor 5.x intercepts every write to fd 1 whose whole payload is
++// `cycle-tracker-report-start: NAME` or `cycle-tracker-report-end: NAME` and accumulates the
++// cycles between the two markers per NAME in ExecutionReport::cycle_tracker. The markers only
++// exist in a zkVM build (`target_os = "zkvm"`); native builds and the wasm bindings are unchanged.
++// ---------------------------------------------------------------------------
++#[cfg(target_os = "zkvm")]
++fn ct_marker(line: String) {
++    use std::io::Write;
++    let _ = std::io::stdout().write_all(line.as_bytes());
++}
++
++// Region around a call expression: `ct_report!("name", call(args)?)`.
++#[cfg(target_os = "zkvm")]
++macro_rules! ct_report {
++    ($name:expr, $body:expr) => {{
++        crate::ct_marker(format!("cycle-tracker-report-start: {}\n", $name));
++        let ct_result = $body;
++        crate::ct_marker(format!("cycle-tracker-report-end: {}\n", $name));
++        ct_result
++    }};
++}
++#[cfg(not(target_os = "zkvm"))]
++macro_rules! ct_report {
++    ($name:expr, $body:expr) => {{
++        let _ = $name;
++        $body
++    }};
++}
++
+ pub mod ber;
+ pub mod pkcs7_parser;
+ pub mod signed_bytes_extractor;
+@@ -269,13 +302,15 @@ fn encode_public_key_to_der(public_key: &PublicKeyType) -> SignatureResult<Vec<u
+ }
+ 
+ pub fn verify_pdf_signature(pdf_bytes: &[u8]) -> SignatureResult<PdfSignatureResult> {
+-    let (signature_der, signed_data) = get_signature_der(pdf_bytes)?;
+-    let verifier_params = parse_signed_data(&signature_der)?;
++    let (signature_der, signed_data) = ct_report!("sig-byterange-scan", get_signature_der(pdf_bytes))?;
++    let verifier_params = ct_report!("sig-cms-parse", parse_signed_data(&signature_der))?;
+ 
+     // CHECK 1 — content integrity: hash the signed byte ranges and compare with
+     // the messageDigest attribute embedded in the SignedData.
+-    let calculated_signed_data_hash =
+-        calculate_signed_data_hash(&signed_data, &verifier_params.algorithm)?;
++    let calculated_signed_data_hash = ct_report!(
++        "hash-signed-bytes",
++        calculate_signed_data_hash(&signed_data, &verifier_params.algorithm)
++    )?;
+ 
+     if let Some(expected) = &verifier_params.signed_data_message_digest {
+         if expected != &calculated_signed_data_hash {
+@@ -296,28 +331,37 @@ pub fn verify_pdf_signature(pdf_bytes: &[u8]) -> SignatureResult<PdfSignatureRes
+ 
+     let is_verified = match &verifier_params.public_key {
+         PublicKeyType::Rsa { modulus, exponent } => {
+-            let pub_key = create_rsa_public_key(modulus, exponent)?;
++            let pub_key = ct_report!("rsa-pubkey", create_rsa_public_key(modulus, exponent))?;
+             let padding = get_pkcs1v15_padding(&verifier_params.algorithm)?;
+-            verify_rsa_signature(
+-                &pub_key,
+-                padding,
+-                &digest_for_signature,
+-                &verifier_params.signature,
+-                &verifier_params.algorithm,
++            ct_report!(
++                "rsa-verify",
++                verify_rsa_signature(
++                    &pub_key,
++                    padding,
++                    &digest_for_signature,
++                    &verifier_params.signature,
++                    &verifier_params.algorithm,
++                )
+             )?
+         }
+         PublicKeyType::Ecdsa {
+             curve_oid,
+             public_key_point,
+-        } => verify_ecdsa_signature(
+-            curve_oid,
+-            public_key_point,
+-            &digest_for_signature,
+-            &verifier_params.signature,
++        } => ct_report!(
++            "ecdsa-verify",
++            verify_ecdsa_signature(
++                curve_oid,
++                public_key_point,
++                &digest_for_signature,
++                &verifier_params.signature,
++            )
+         )?,
+     };
+ 
+-    let public_key_der = encode_public_key_to_der(&verifier_params.public_key)?;
++    let public_key_der = ct_report!(
++        "sig-pubkey-encode",
++        encode_public_key_to_der(&verifier_params.public_key)
++    )?;
+ 
+     Ok(PdfSignatureResult {
+         is_valid: is_verified,

@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SWA-2_p8_libreoffice_subset_i5_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=782653
+verify_and_extract=OK pages=8 signature_valid=true message_digest=2cd79bcbed7448d44594835fb04d4915b48872f5751156eb82e91f26397b9433
+page[0].chars=659
+page[1].chars=717
+page[2].chars=714
+page[3].chars=710
+page[4].chars=702
+page[5].chars=721
+page[6].chars=735
+page[7].chars=718
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

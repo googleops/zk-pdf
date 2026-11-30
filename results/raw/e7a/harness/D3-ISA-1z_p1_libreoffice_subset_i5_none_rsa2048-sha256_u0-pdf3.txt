@@ -1,0 +1,6 @@
+file=/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-ISA-1z_p1_libreoffice_subset_i5_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=531897
+verify_and_extract=OK pages=1 signature_valid=true message_digest=d496d70973ee32ac986177801f3ab7324b04f8bd2bc8f14c69678686d971f88d
+page[0].chars=653
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

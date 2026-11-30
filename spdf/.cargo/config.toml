@@ -1,0 +1,3 @@
+# Never talk to the Succinct Prover Network from this workspace (AGENTS.md safety rule).
+[env]
+SP1_PROVER = "cpu"

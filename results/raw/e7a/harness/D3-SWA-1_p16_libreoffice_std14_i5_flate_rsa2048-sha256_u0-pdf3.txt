@@ -1,0 +1,21 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SWA-1_p16_libreoffice_std14_i5_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=102765
+verify_and_extract=OK pages=16 signature_valid=true message_digest=48187916137ee5a0c857b9b2ff0ba546c6d37c71041d38920cad5e1dde3d7608
+page[0].chars=677
+page[1].chars=738
+page[2].chars=729
+page[3].chars=746
+page[4].chars=743
+page[5].chars=722
+page[6].chars=729
+page[7].chars=716
+page[8].chars=710
+page[9].chars=742
+page[10].chars=717
+page[11].chars=719
+page[12].chars=730
+page[13].chars=728
+page[14].chars=720
+page[15].chars=701
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

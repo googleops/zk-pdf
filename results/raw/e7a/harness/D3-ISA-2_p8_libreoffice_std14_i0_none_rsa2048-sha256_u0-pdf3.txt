@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ISA-2_p8_libreoffice_std14_i0_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=50425
+verify_and_extract=OK pages=8 signature_valid=true message_digest=c7d460504b2dc82865b938f84ed56eefa0b49f52a9a122f3445fca5a3bc808cc
+page[0].chars=638
+page[1].chars=708
+page[2].chars=708
+page[3].chars=719
+page[4].chars=724
+page[5].chars=733
+page[6].chars=703
+page[7].chars=723
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

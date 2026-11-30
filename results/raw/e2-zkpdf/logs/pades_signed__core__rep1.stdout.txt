@@ -1,0 +1,31 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/pades_signed.pdf
+page: 0
+substring: Krótka instrukcja podpisywania dokumentu PDF elektronicznie
+offset: 0
+2026-11-28T15:06:43.473244Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T15:06:43.822244Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T15:06:43.864703Z  INFO prove_core: clk = 10000000 pc = 0x226194
+2026-11-28T15:06:44.204372Z  INFO prove_core: clk = 20000000 pc = 0x27f538
+2026-11-28T15:06:44.633165Z  INFO prove_core: clk = 30000000 pc = 0x281bfc
+2026-11-28T15:06:45.056401Z  INFO prove_core: clk = 40000000 pc = 0x23f250
+2026-11-28T15:06:45.529795Z  INFO prove_core: clk = 50000000 pc = 0x23eff0
+2026-11-28T15:06:46.025947Z  INFO prove_core: clk = 60000000 pc = 0x2a0030
+2026-11-28T15:06:48.260353Z  INFO prove_core:generate main traces: close time.busy=1.05s time.idle=3.04µs index=0
+2026-11-28T15:06:48.623983Z  INFO prove_core: clk = 10000000 pc = 0x226194
+2026-11-28T15:06:54.566955Z  INFO prove_core:generate main traces: close time.busy=1.32s time.idle=4.20µs index=1
+2026-11-28T15:06:56.472920Z  INFO prove_core: clk = 20000000 pc = 0x27f538
+2026-11-28T15:07:00.998402Z  INFO prove_core:generate main traces: close time.busy=917ms time.idle=3.73µs index=2
+2026-11-28T15:09:34.079627Z  INFO prove_core:generate main traces: close time.busy=544ms time.idle=6.86µs index=3
+2026-11-28T15:11:47.464073Z  INFO prove_core: clk = 30000000 pc = 0x281bfc
+2026-11-28T15:11:50.079703Z  INFO prove_core:generate main traces: close time.busy=559ms time.idle=5.82µs index=4
+2026-11-28T15:13:56.098634Z  INFO prove_core: clk = 40000000 pc = 0x23f250
+2026-11-28T15:13:58.185536Z  INFO prove_core:generate main traces: close time.busy=524ms time.idle=4.30µs index=5
+2026-11-28T15:16:34.317485Z  INFO prove_core: clk = 50000000 pc = 0x23eff0
+2026-11-28T15:16:36.616443Z  INFO prove_core:generate main traces: close time.busy=666ms time.idle=3.79µs index=6
+2026-11-28T15:18:40.169074Z  INFO prove_core: clk = 60000000 pc = 0x2a0030
+2026-11-28T15:18:42.907410Z  INFO prove_core:generate main traces: close time.busy=1.14s time.idle=3.81µs index=7
+2026-11-28T15:20:37.580166Z  INFO prove_core:generate main traces: close time.busy=1.79s time.idle=2.90µs index=8
+2026-11-28T15:25:35.614493Z  INFO prove_core: close time.busy=1130s time.idle=2.08s
+Successfully generated proof!
+2026-11-28T15:25:41.068735Z  INFO verify: close time.busy=5.41s time.idle=2.61µs
+Successfully verified proof!

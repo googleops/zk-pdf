@@ -1,0 +1,109 @@
+diff --git a/circuits/Cargo.lock b/circuits/Cargo.lock
+index 7790ecb..6dd3bdc 100644
+--- a/circuits/Cargo.lock
++++ b/circuits/Cargo.lock
+@@ -711,6 +711,20 @@ name = "bytemuck"
+ version = "1.22.0"
+ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "b6b1fc10dbac614ebc03540c9dbd60e83887fda27794998c6528f1782047d540"
++dependencies = [
++ "bytemuck_derive",
++]
++
++[[package]]
++name = "bytemuck_derive"
++version = "1.12.1"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "6a1f896587b6f2c069c73d2f0913e2d590c3990285cd2f0b6aa02b786b4c679c"
++dependencies = [
++ "proc-macro2",
++ "quote",
++ "syn 3.0.10",
++]
+ 
+ [[package]]
+ name = "byteorder"
+@@ -3622,11 +3636,13 @@ dependencies = [
+ 
+ [[package]]
+ name = "rsa"
+-version = "0.9.8"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "78928ac1ed176a5ca1d17e578a1825f3d81ca54cf41053a592584b020cfd691b"
++version = "0.9.6"
++source = "git+https://github.com/sp1-patches/RustCrypto-RSA?tag=patch-0.9.6-sp1-5.0.0#ecd3092f39acbf69752bbb009a52340c0fdf470c"
+ dependencies = [
++ "bytemuck",
++ "cfg-if",
+  "const-oid",
++ "crypto-bigint",
+  "digest 0.10.7",
+  "num-bigint-dig",
+  "num-integer",
+@@ -3635,6 +3651,7 @@ dependencies = [
+  "pkcs8",
+  "rand_core 0.6.4",
+  "signature",
++ "sp1-lib",
+  "spki",
+  "subtle",
+  "zeroize",
+@@ -4039,8 +4056,7 @@ dependencies = [
+ [[package]]
+ name = "sha2"
+ version = "0.10.9"
+-source = "registry+https://github.com/rust-lang/crates.io-index"
+-checksum = "a7507d819769d01a365ab707794a4084392c824f54a7a6a7862f8c3d0892b283"
++source = "git+https://github.com/sp1-patches/RustCrypto-hashes?tag=patch-sha2-0.10.9-sp1-4.0.0#0b1945eea7d9a776fd6e50ffd5fc51f0c5e6f155"
+ dependencies = [
+  "cfg-if",
+  "cpufeatures",
+@@ -4335,6 +4351,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
+ checksum = "03046db52868c1b60e8acffa0777ef6dc11ec1bbbb10b9eb612a871f69c8d3f6"
+ dependencies = [
+  "bincode",
++ "elliptic-curve",
+  "serde",
+  "sp1-primitives",
+ ]
+@@ -4732,6 +4749,17 @@ dependencies = [
+  "unicode-ident",
+ ]
+ 
++[[package]]
++name = "syn"
++version = "3.0.10"
++source = "registry+https://github.com/rust-lang/crates.io-index"
++checksum = "4ae9ccbea3a7b0b09443036490c8f34a8b1b760fd345e5c0dae0aac718faea79"
++dependencies = [
++ "proc-macro2",
++ "quote",
++ "unicode-ident",
++]
++
+ [[package]]
+ name = "syn-solidity"
+ version = "0.8.25"
+diff --git a/circuits/Cargo.toml b/circuits/Cargo.toml
+index b13130f..a540b03 100644
+--- a/circuits/Cargo.toml
++++ b/circuits/Cargo.toml
+@@ -9,3 +9,18 @@ resolver = "2"
+ [workspace.dependencies]
+ alloy-sol-types = "0.8"
+ 
++# ---------------------------------------------------------------------------
++# zkPDF-opt (P1, mid-course review §3.1): SP1 v5 precompile patches for the crates zkPDF's guest
++# uses. Applied at the *workspace root* - zkPDF's own [patch.crates-io] sits in program/Cargo.toml,
++# which Cargo ignores ("patch for the non root package will be ignored"), so the stock guest hashes
++# with unpatched software SHA-2 and verifies RSA with unpatched num-bigint.
++#   sha2:  sp1-patches/RustCrypto-hashes tag patch-sha2-0.10.9-sp1-4.0.0 (sha256_compress/extend
++#          syscalls; cfg-gated on target_os="zkvm", target_vendor="succinct")
++#   rsa:   sp1-patches/RustCrypto-RSA tag patch-0.9.6-sp1-5.0.0 (u256x2048_mul precompile modpow
++#          for e=65537, rsa 0.9.6)
++# No SP1 v5 SHA-1 precompile patch exists (sp1-patches/RustCrypto-hashes has sha2/sha3 patch tags
++# only), so SHA-1 documents keep the software path.
++# ---------------------------------------------------------------------------
++[patch.crates-io]
++sha2 = { git = "https://github.com/sp1-patches/RustCrypto-hashes", package = "sha2", tag = "patch-sha2-0.10.9-sp1-4.0.0" }
++rsa = { git = "https://github.com/sp1-patches/RustCrypto-RSA", tag = "patch-0.9.6-sp1-5.0.0" }

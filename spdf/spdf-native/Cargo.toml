@@ -1,0 +1,27 @@
+[package]
+name = "spdf-native"
+description = "SPDF native verifier, hint builder and (feature `sp1`) execute-only guest runner"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "spdf"
+path = "src/main.rs"
+
+[dependencies]
+spdf-core = { workspace = true }
+serde = { workspace = true }
+bincode = { workspace = true }
+clap = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }
+
+[features]
+default = []
+# Host-side execute-only runner of the SP1 guest (pulls in sp1-sdk; never needed for native verification).
+sp1 = ["dep:sp1-sdk"]
+
+[dependencies.sp1-sdk]
+version = "=5.0.4"
+optional = true

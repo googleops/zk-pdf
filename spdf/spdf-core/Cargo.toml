@@ -1,0 +1,27 @@
+[package]
+name = "spdf-core"
+description = "SPDF strict reader: signed-revision derivation, xref/object resolution, CMS, text semantics, claims, lint (no_std + alloc)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+sha1 = { workspace = true }
+sha2 = { workspace = true }
+rsa = { workspace = true }
+miniz_oxide = { workspace = true }
+# no_std floating-point helpers (sqrt); already in the zkPDF-opt lock as a transitive dependency.
+libm = "=0.2.11"
+# Only linked when the `profile` feature is on (guest-only instrumentation).
+sp1-zkvm = { version = "=5.0.0", optional = true }
+
+[features]
+default = []
+# H3' R-exec-prof: cycle-tracker markers in the SP1 guest. Off for the headline ELF.
+profile = ["dep:sp1-zkvm"]
+# Test-only builders for signed fixtures (certificate + CMS SignedData). Never enable in the guest.
+testkit = []
+
+[dev-dependencies]
+rand = { workspace = true }

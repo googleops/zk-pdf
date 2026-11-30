@@ -1,0 +1,5 @@
+pdf_path: /home/andrew/bzd-wt/data-p4-d2-public-corpus/data/d2-public/files/d2-boe-be7b4f74c8ef.pdf
+page: 0
+substring: II. AUTORIDADES Y PERSONAL
+offset: 0
+{"cycles":47036581,"proof_bytes":1477354,"prove_s":1090.080233587,"verify_s":0.097719737}

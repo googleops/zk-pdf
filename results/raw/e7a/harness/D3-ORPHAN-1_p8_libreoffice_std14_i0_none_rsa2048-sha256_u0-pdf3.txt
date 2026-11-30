@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ORPHAN-1_p8_libreoffice_std14_i0_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=48848
+verify_and_extract=OK pages=8 signature_valid=true message_digest=444d2d50810ad604b8e4b3c67f393520540677bda713854d35d1d0c61d8c0faf
+page[0].chars=638
+page[1].chars=708
+page[2].chars=708
+page[3].chars=719
+page[4].chars=724
+page[5].chars=733
+page[6].chars=703
+page[7].chars=723
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

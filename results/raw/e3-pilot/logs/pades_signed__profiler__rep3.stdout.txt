@@ -1,0 +1,29 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/pades_signed.pdf
+page: 0
+substring: Krótka instrukcja podpisywania dokumentu PDF elektronicznie
+offset: 0
+Program executed successfully.
+Substring matches: true
+Message digest hash: 0x0cc1d1f2bcd434279250a5b7371652ddba89724495f9e16c9ad1a442c7c93034
+Signer key hash: 0x9179a8acef80d364910d1a5d716d134e1a2ce030f94d04c43875334d803bd55e
+Substring hash: 0x13fea08ac8baec476eb73b95f42e41656c1fde46913d647c0428060cda67ee94
+Nullifier: 0x1064d4a3e345fa7578aff2f7fbdaf575ef21b674a9b645ec5afe5c5b9d8dc23e
+Number of cycles: 63850941
+cycle-tracker-report: commit cycles=9456 invocations=1
+cycle-tracker-report: hash-signed-bytes cycles=15570069 invocations=1
+cycle-tracker-report: inflate-content cycles=613125 invocations=1
+cycle-tracker-report: inflate-font cycles=261550 invocations=4
+cycle-tracker-report: inflate-objstm cycles=143476 invocations=1
+cycle-tracker-report: io-read cycles=4467046 invocations=1
+cycle-tracker-report: pdf-page-tree cycles=1402068 invocations=1
+cycle-tracker-report: pdf-parse-objects cycles=2412874 invocations=1
+cycle-tracker-report: rsa-pubkey cycles=7409 invocations=1
+cycle-tracker-report: rsa-verify cycles=19847794 invocations=1
+cycle-tracker-report: sig-byterange-scan cycles=14229291 invocations=1
+cycle-tracker-report: sig-cms-parse cycles=357683 invocations=1
+cycle-tracker-report: sig-pubkey-encode cycles=28524 invocations=1
+cycle-tracker-report: text-cmap-parse cycles=394171 invocations=4
+cycle-tracker-report: text-decode cycles=1150008 invocations=1
+cycle-tracker-report: text-fonts-page cycles=775397 invocations=1
+cycle-tracker-report: text-tokenize cycles=4094665 invocations=1
+cycle-tracker-report: verify-total cycles=59368205 invocations=1

@@ -1,0 +1,7 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-H2_p2_libreoffice_subset_i0_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=127312
+verify_and_extract=OK pages=2 signature_valid=true message_digest=ae0681cbd1cea6fee1a9d70cd04729d7fa075ddf7a5236f9d163fac3401d9157
+page[0].chars=671
+page[1].chars=715
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

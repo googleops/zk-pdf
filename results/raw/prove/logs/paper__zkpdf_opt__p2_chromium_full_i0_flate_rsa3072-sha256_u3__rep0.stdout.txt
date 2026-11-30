@@ -1,0 +1,4 @@
+pdf_path: /home/andrew/bzd-wt/data-p2-d1-generator/data/generated/d1/p2_chromium_full_i0_flate_rsa3072-sha256_u3.pdf
+page: 0
+substring: Northbridge University
+offset: 0

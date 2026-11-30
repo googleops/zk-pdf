@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-R1_p4_latex_subset_i0_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=60507
+verify_and_extract=OK pages=4 signature_valid=true message_digest=b1afa77897b63ebdb3c1f732b52d6fa0ccff744ea23dbaf7fbfc483b2dfc2f4c
+page[0].chars=625
+page[1].chars=649
+page[2].chars=680
+page[3].chars=667
+match_offset=615
+verify_text=OK substring_matches=true signature_valid=true

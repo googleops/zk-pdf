@@ -1,0 +1,10 @@
+[package]
+name = "e7e-text-harness"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+zkpdf-core = { package = "core", path = "../../e7-poc/vendor/zkpdf/pdf-utils/core" }
+
+[profile.release]
+debug = false

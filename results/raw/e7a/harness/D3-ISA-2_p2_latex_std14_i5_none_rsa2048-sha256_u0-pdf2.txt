@@ -1,0 +1,7 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ISA-2_p2_latex_std14_i5_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=747373
+verify_and_extract=OK pages=2 signature_valid=true message_digest=01619bdb6a55d3e6f0fbfe1c6bcbc828f81aa46a78d9fa59b3cdf66058ed4209
+page[0].chars=621
+page[1].chars=723
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

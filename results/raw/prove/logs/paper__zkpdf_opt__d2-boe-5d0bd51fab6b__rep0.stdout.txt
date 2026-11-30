@@ -1,0 +1,4 @@
+pdf_path: /home/andrew/bzd-wt/data-p4-d2-public-corpus/data/d2-public/files/d2-boe-5d0bd51fab6b.pdf
+page: 0
+substring: III. OTRAS DISPOSICIONES
+offset: 0

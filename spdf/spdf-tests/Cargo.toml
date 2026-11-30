@@ -1,0 +1,10 @@
+[package]
+name = "spdf-tests"
+description = "SPDF acceptance tests: hand-built signed fixtures for every reject code, plus corpus tests"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+spdf-core = { workspace = true, features = ["testkit"] }
+rand = { workspace = true }

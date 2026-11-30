@@ -1,0 +1,3 @@
+stderr: WARNING: Using insecure random number generator.
+stderr: WARNING: Using insecure random number generator.
+stderr: WARNING: Using insecure random number generator.

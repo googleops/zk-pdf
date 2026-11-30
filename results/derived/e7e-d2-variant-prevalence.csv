@@ -1,0 +1,5 @@
+group,key,n,met,unweighted,publisher_weighted,country_weighted
+swa2z_structural,all,171,171,1.0,1.0,1.0
+swa2z_zkpdf_met,all,171,168,0.982456,0.952146,0.929264
+usf_structural,all,171,171,1.0,1.0,1.0
+isa_precondition_met,all,171,0,0.0,0.0,0.0

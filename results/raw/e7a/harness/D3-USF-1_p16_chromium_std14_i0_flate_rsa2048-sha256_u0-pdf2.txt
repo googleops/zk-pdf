@@ -1,0 +1,21 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-USF-1_p16_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=49554
+verify_and_extract=OK pages=16 signature_valid=true message_digest=3e43f41d31f2de9a2aa08a199fe673e263b925eef085544d96c48bc86a5cb1f5
+page[0].chars=635
+page[1].chars=707
+page[2].chars=731
+page[3].chars=728
+page[4].chars=716
+page[5].chars=709
+page[6].chars=726
+page[7].chars=754
+page[8].chars=717
+page[9].chars=739
+page[10].chars=717
+page[11].chars=727
+page[12].chars=739
+page[13].chars=719
+page[14].chars=733
+page[15].chars=732
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

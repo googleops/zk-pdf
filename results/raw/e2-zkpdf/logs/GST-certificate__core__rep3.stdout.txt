@@ -1,0 +1,18 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/GST-certificate.pdf
+page: 0
+substring: (Amended)
+offset: 0
+2026-11-28T14:59:58.401105Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T14:59:58.689022Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T14:59:58.736202Z  INFO prove_core: clk = 10000000 pc = 0x2271cc
+2026-11-28T14:59:59.102303Z  INFO prove_core: clk = 20000000 pc = 0x23f2b4
+2026-11-28T15:00:01.175229Z  INFO prove_core:generate main traces: close time.busy=594ms time.idle=2.26µs index=0
+2026-11-28T15:00:01.528283Z  INFO prove_core: clk = 10000000 pc = 0x2271cc
+2026-11-28T15:00:04.428506Z  INFO prove_core:generate main traces: close time.busy=477ms time.idle=2.46µs index=1
+2026-11-28T15:00:05.888450Z  INFO prove_core: clk = 20000000 pc = 0x23f2b4
+2026-11-28T15:00:08.475411Z  INFO prove_core:generate main traces: close time.busy=593ms time.idle=3.47µs index=2
+2026-11-28T15:01:53.864116Z  INFO prove_core:generate main traces: close time.busy=1.31s time.idle=2.69µs index=3
+2026-11-28T15:06:29.358706Z  INFO prove_core: close time.busy=389s time.idle=1.86s
+Successfully generated proof!
+2026-11-28T15:06:31.983638Z  INFO verify: close time.busy=2.51s time.idle=2.52µs
+Successfully verified proof!

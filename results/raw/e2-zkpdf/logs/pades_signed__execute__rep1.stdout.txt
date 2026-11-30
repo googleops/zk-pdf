@@ -1,0 +1,11 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/pades_signed.pdf
+page: 0
+substring: Krótka instrukcja podpisywania dokumentu PDF elektronicznie
+offset: 0
+Program executed successfully.
+Substring matches: true
+Message digest hash: 0x0cc1d1f2bcd434279250a5b7371652ddba89724495f9e16c9ad1a442c7c93034
+Signer key hash: 0x9179a8acef80d364910d1a5d716d134e1a2ce030f94d04c43875334d803bd55e
+Substring hash: 0x13fea08ac8baec476eb73b95f42e41656c1fde46913d647c0428060cda67ee94
+Nullifier: 0x1064d4a3e345fa7578aff2f7fbdaf575ef21b674a9b645ec5afe5c5b9d8dc23e
+Number of cycles: 63789836

@@ -1,0 +1,4 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SWA-2_p16_latex_std14_i5_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=790037
+verify_and_extract=ERR text extraction error: ParseError("Missing 'endobj' for dictionary object")
+verify_text=ERR text extraction error: ParseError("Missing 'endobj' for dictionary object")

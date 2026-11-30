@@ -1,0 +1,6 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ISA-2_p1_libreoffice_std14_i5_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=52914
+verify_and_extract=OK pages=1 signature_valid=true message_digest=a9171f001a6129ed69d790a9b1dd873ed064e93bda936ff43bf632c1d74ebf63
+page[0].chars=640
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

@@ -1,0 +1,27 @@
+SPDF — sound zero-knowledge claims over legacy-signed PDFs
+Copyright 2026 Andrew Febrian Miyata, Philipus Suryo Subandoro,
+Devi Dwi Purwanto, Slamet Winardi, Albert Gunadhi
+
+The files in this repository are distributed under the Apache License,
+Version 2.0 (see LICENSE), except the data identified in README.md and
+LICENSE-DATA, which are distributed under Creative Commons Attribution 4.0
+International (see LICENSE-DATA).
+
+Third-party material
+--------------------
+
+1. experiments/p1-zkpdf-baseline/ contains harness code and patches derived
+   from zkPDF (https://github.com/privacy-ethereum/zkpdf), pinned at commit
+   dd6f3ac69ccb5be3d2ef0130bb8e33b2f52d1e18.  Those files keep the zkPDF
+   upstream licence.  The vendored zkPDF tree is not part of this release;
+   see the upstream repository for its licence text.
+
+2. The Rust crates used by spdf/ and by the experiment harnesses are listed,
+   with exact versions, in the corresponding Cargo.lock files.  Each crate
+   keeps its own licence; see the crate metadata in Cargo.lock.
+
+3. The D1 corpus was generated with pyHanko and ReportLab; the PDFs contain
+   only synthetic data.  No third-party document text is redistributed.
+
+No warranty is given for the experimental harnesses; they are provided to
+reproduce the measurements described in the paper.

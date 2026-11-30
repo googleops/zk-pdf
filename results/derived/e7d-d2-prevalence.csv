@@ -1,0 +1,32 @@
+group,key,n,met,unweighted,publisher_weighted,country_weighted
+all,all,198,0,0.0,0.0,0.0
+revision_types,classic,80,0,0.0,0.0,0.0
+revision_types,"classic,classic",40,0,0.0,0.0,0.0
+revision_types,"classic,classic,classic",72,0,0.0,0.0,0.0
+revision_types,"classic,classic,classic,classic",4,0,0.0,0.0,0.0
+revision_types,"classic,classic,classic,classic,classic,classic,classic,classic,classic,classic,classic",1,0,0.0,0.0,0.0
+revision_types,"classic,classic,classic,classic,classic,classic,classic,classic,classic,classic,classic,classic,classic,classic",1,0,0.0,0.0,0.0
+num_revisions_computed,1,80,0,0.0,0.0,0.0
+num_revisions_computed,11,1,0,0.0,0.0,0.0
+num_revisions_computed,14,1,0,0.0,0.0,0.0
+num_revisions_computed,2,40,0,0.0,0.0,0.0
+num_revisions_computed,3,72,0,0.0,0.0,0.0
+num_revisions_computed,4,4,0,0.0,0.0,0.0
+page_in_objstm,False,198,0,0.0,0.0,0.0
+sig_alg,rsassa_pkcs1v15,85,0,0.0,0.0,0.0
+sig_alg,sha256_rsa,109,0,0.0,0.0,0.0
+sig_alg,sha512_rsa,4,0,0.0,0.0,0.0
+hash_alg,sha1,67,0,0.0,0.0,0.0
+hash_alg,sha256,127,0,0.0,0.0,0.0
+hash_alg,sha512,4,0,0.0,0.0,0.0
+publisher,Agencia Estatal Boletín Oficial del Estado,40,0,0.0,0.0,0.0
+publisher,BBPOM di Pekanbaru,1,0,0.0,0.0,0.0
+publisher,Badan Keamanan Laut Republik Indonesia,5,0,0.0,0.0,0.0
+publisher,Boletín Oficial de la República Argentina,5,0,0.0,0.0,0.0
+publisher,Diario Oficial El Peruano,4,0,0.0,0.0,0.0
+publisher,Imprensa Oficial do Estado do Espírito Santo,40,0,0.0,0.0,0.0
+publisher,Prefeitura Municipal de Ibiporã,27,0,0.0,0.0,0.0
+publisher,Prefeitura Municipal de Nova Friburgo,11,0,0.0,0.0,0.0
+publisher,Prefeitura Municipal de Presidente Prudente,25,0,0.0,0.0,0.0
+publisher,Prefeitura Municipal de São Luís,40,0,0.0,0.0,0.0
+reason,classic_xref_revision,198,0,0,0,0

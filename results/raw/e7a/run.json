@@ -1,0 +1,37 @@
+{
+  "timestamp": "2026-11-28T13:48:14Z",
+  "git_commit": "56aeb8815257c854708c3f8bbd1d2e23f6cc73c1",
+  "host": "mtlfk-Aplha",
+  "cpu_model": "AMD Ryzen Threadripper 3960X 24-Core Processor",
+  "cores": 48,
+  "ram_gb": 125.7,
+  "os": "Linux 7.0.0-38-generic",
+  "toolchain_versions": {
+    "python": "3.11.18",
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
+    "cargo_prove": "cargo-prove sp1 (38f0f14 2025-06-02T17:48:38Z)"
+  },
+  "system": "zkpdf-native",
+  "repetition": 1,
+  "runs": {
+    "native": {
+      "items": 960,
+      "zkpdf_accept": 180,
+      "verifier_fooled_zkpdf": 120,
+      "pyhanko_accept": 684,
+      "pdf2_accept": 180,
+      "runtime_ms_median": 3.017,
+      "runtime_ms_mean": 4.913,
+      "timing_class": "pilot",
+      "loadavg_start": 2.7,
+      "loadavg_end": 2.7
+    },
+    "sp1": {
+      "cases": 6,
+      "mismatches": 0,
+      "execute_only": true,
+      "sp1_prover": "cpu"
+    }
+  }
+}

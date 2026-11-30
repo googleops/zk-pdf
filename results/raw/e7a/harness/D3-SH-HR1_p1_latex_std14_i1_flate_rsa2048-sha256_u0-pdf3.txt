@@ -1,0 +1,6 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-HR1_p1_latex_std14_i1_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=25347
+verify_and_extract=OK pages=1 signature_valid=true message_digest=f3c89926847f45514720e8ca8456a857ed274df24f123083a6323ec3b9b656cf
+page[0].chars=639
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

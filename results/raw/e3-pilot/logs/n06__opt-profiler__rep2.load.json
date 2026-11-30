@@ -1,0 +1,38 @@
+{
+ "start": {
+  "loadavg1": 39.12,
+  "loadavg5": 48.65,
+  "loadavg15": 53.5,
+  "other_heavy": [
+   "2806887:zkpdf:2610%:34798MB:28s",
+   "2813367:ps:200%:4MB:0s",
+   "2813349:gs:67%:27MB:0s",
+   "2812362:soffice.bin:31%:259MB:3s",
+   "2813127:soffice.bin:30%:152MB:0s",
+   "2812600:soffice.bin:29%:238MB:2s",
+   "2811149:soffice.bin:28%:379MB:9s",
+   "2810200:soffice.bin:27%:386MB:14s",
+   "2811158:soffice.bin:27%:331MB:9s",
+   "2812864:soffice.bin:26%:155MB:1s"
+  ],
+  "other_cpu_pct_sum": 3243.3
+ },
+ "end": {
+  "loadavg1": 41.69,
+  "loadavg5": 48.89,
+  "loadavg15": 53.53,
+  "other_heavy": [
+   "2806887:zkpdf:2934%:35022MB:35s",
+   "2813911:ps:300%:4MB:0s",
+   "2813910:gs:88%:26MB:0s",
+   "1592668:herdr:16%:33MB:17551s",
+   "2807221:python:12%:96MB:28s",
+   "2807226:python:12%:94MB:28s",
+   "2807227:python:10%:100MB:28s",
+   "2807225:python:9%:99MB:28s",
+   "1607043:herdr:9%:15MB:16430s",
+   "2807222:python:8%:99MB:28s"
+  ],
+  "other_cpu_pct_sum": 3448.0
+ }
+}

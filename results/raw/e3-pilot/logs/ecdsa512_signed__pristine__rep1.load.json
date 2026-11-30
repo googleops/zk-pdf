@@ -1,0 +1,38 @@
+{
+ "start": {
+  "loadavg1": 21.63,
+  "loadavg5": 39.31,
+  "loadavg15": 52.13,
+  "other_heavy": [
+   "2385668:ps:200%:4MB:0s",
+   "2384156:soffice.bin:37%:387MB:10s",
+   "2385348:soffice.bin:34%:260MB:3s",
+   "2384947:soffice.bin:31%:259MB:6s",
+   "2384409:soffice.bin:30%:329MB:9s",
+   "2384413:soffice.bin:28%:329MB:9s",
+   "2384361:soffice.bin:28%:332MB:9s",
+   "2385077:soffice.bin:28%:238MB:5s",
+   "2384928:soffice.bin:27%:259MB:6s",
+   "2384807:soffice.bin:26%:259MB:7s"
+  ],
+  "other_cpu_pct_sum": 825.9
+ },
+ "end": {
+  "loadavg1": 20.78,
+  "loadavg5": 38.83,
+  "loadavg15": 51.91,
+  "other_heavy": [
+   "2386514:opencltest:79%:87MB:0s",
+   "2386261:soffice.bin:66%:259MB:1s",
+   "2385761:soffice.bin:48%:310MB:3s",
+   "2384807:soffice.bin:37%:348MB:11s",
+   "2384777:soffice.bin:37%:349MB:11s",
+   "2384964:soffice.bin:36%:387MB:10s",
+   "2385348:soffice.bin:36%:322MB:7s",
+   "2384947:soffice.bin:35%:413MB:10s",
+   "2384764:soffice.bin:34%:388MB:11s",
+   "2384928:soffice.bin:33%:408MB:10s"
+  ],
+  "other_cpu_pct_sum": 719.6
+ }
+}

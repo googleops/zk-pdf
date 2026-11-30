@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ISA-2_p4_libreoffice_subset_i5_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=641670
+verify_and_extract=OK pages=4 signature_valid=true message_digest=4da330cb2fc67b842d7d4593cf02626bcd133d5714dca7f7b84332dc18941524
+page[0].chars=652
+page[1].chars=716
+page[2].chars=736
+page[3].chars=746
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

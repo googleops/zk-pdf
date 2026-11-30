@@ -1,0 +1,23 @@
+	Command being timed: "/usr/bin/timeout 3600 /home/andrew/bzd-wt/exp-prove-quiet/spdf/target/release/spdf prove --pdf /home/andrew/bzd-wt/data-p2-d1-generator/data/generated/d1/p2_chromium_full_i0_flate_rsa3072-sha256_u3.pdf --claim substring --text Northbridge University --page 1 --lint strict --hash-policy legacy-sha1 --elf /home/andrew/bzd-wt/exp-prove-quiet/spdf/elf/spdf-guest"
+	User time (seconds): 39881.57
+	System time (seconds): 647.04
+	Percent of CPU this job got: 3786%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 17:50.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 62143004
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 152567056
+	Voluntary context switches: 3713515
+	Involuntary context switches: 5984734
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 29208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

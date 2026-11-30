@@ -1,0 +1,11 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/ecdsa384_signed.pdf
+page: 0
+substring: ECDSA P-256 Signed PDF
+offset: 0
+Program executed successfully.
+Substring matches: true
+Message digest hash: 0xeffc0b28be9643a308012aecaf92f4704949a02c3bfe10309649b62a062a76c4
+Signer key hash: 0x9a36b5870acf821d272e5250d849cb18d5663f9c5c375ba88f8e8671a9adb856
+Substring hash: 0xdefc927a1c0242fafb6dac73a73115be6ef017b03a742d879b4f988d9e278191
+Nullifier: 0xa2a841f48d3af6ea319ca21bae074d02fbfc5ffdbd47177d885bbb27d9af45ba
+Number of cycles: 52032815

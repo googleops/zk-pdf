@@ -1,0 +1,38 @@
+{
+ "start": {
+  "loadavg1": 28.14,
+  "loadavg5": 22.61,
+  "loadavg15": 37.11,
+  "other_heavy": [
+   "2525148:tesseract:275%:57MB:0s",
+   "2525129:tesseract:273%:57MB:0s",
+   "2525202:pgrep:200%:4MB:0s",
+   "2525181:tesseract:171%:57MB:0s",
+   "2525199:tesseract:166%:29MB:0s",
+   "2525196:tesseract:160%:37MB:0s",
+   "2525195:tesseract:150%:37MB:0s",
+   "2525198:tesseract:125%:30MB:0s",
+   "2525187:tesseract:125%:54MB:0s",
+   "2525191:tesseract:122%:54MB:0s"
+  ],
+  "other_cpu_pct_sum": 1935.9
+ },
+ "end": {
+  "loadavg1": 29.73,
+  "loadavg5": 23.04,
+  "loadavg15": 37.17,
+  "other_heavy": [
+   "2525933:tesseract:302%:56MB:0s",
+   "2525964:tesseract:250%:56MB:0s",
+   "2525954:tesseract:234%:57MB:0s",
+   "2525966:tesseract:214%:58MB:0s",
+   "2525970:tesseract:200%:55MB:0s",
+   "2525971:tesseract:191%:55MB:0s",
+   "2526002:pdftoppm:150%:29MB:0s",
+   "2525978:tesseract:125%:54MB:0s",
+   "2525994:tesseract:111%:53MB:0s",
+   "2525988:tesseract:110%:53MB:0s"
+  ],
+  "other_cpu_pct_sum": 2062.4
+ }
+}

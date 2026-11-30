@@ -1,0 +1,18 @@
+{
+  "items": 120,
+  "zkpdf_verify_text_accept": 60,
+  "zkpdf_signature_valid": 120,
+  "verifier_fooled_zkpdf": 60,
+  "pdf2_accepted_sanity_failures": 0,
+  "reject_classes": {
+    "accepted": 60,
+    "parse_failure": 0,
+    "signature_failure": 0,
+    "text_not_extracted": 60,
+    "other": 0
+  },
+  "timing_class": "pilot",
+  "loadavg_start": 6.36572265625,
+  "loadavg_end": 6.36572265625,
+  "csv": "results/raw/e7a/zkpdf-native-adaptive.csv"
+}

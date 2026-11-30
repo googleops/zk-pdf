@@ -1,0 +1,4 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-USF-1_p1_libreoffice_std14_i5_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=52451
+verify_and_extract=ERR signature verification error: PDF is not digitally signed: /ByteRange not found
+verify_text=ERR signature verification error: PDF is not digitally signed: /ByteRange not found

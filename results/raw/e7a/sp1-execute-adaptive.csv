@@ -1,0 +1,3 @@
+item_id,variant,exit_code,guest_substring_matches,native_verify_text,mismatch,cycles,pdf,page,substring,offset
+D3-SWA-2z_p1_chromium_std14_i0_flate_rsa2048-sha256_u0,D3-SWA-2z,0,True,True,False,12524279,/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-SWA-2z_p1_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf,1,FAKEGPA400,0
+D3-SWA-2z_p16_chromium_std14_i0_flate_rsa2048-sha256_u0,D3-SWA-2z,0,True,True,False,16926161,/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-SWA-2z_p16_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf,8,FAKEGPA400,0

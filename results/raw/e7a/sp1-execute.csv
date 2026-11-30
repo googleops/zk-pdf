@@ -1,0 +1,7 @@
+item_id,variant,exit_code,guest_substring_matches,native_verify_text,mismatch,cycles,pdf,page,substring,offset
+D3-CTRL-1_p1_chromium_std14_i0_flate_rsa2048-sha256_u0,D3-CTRL-1,0,True,True,False,13763231,/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-CTRL-1_p1_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf,1,Northbridge University,0
+D3-CTRL-1_p16_chromium_std14_i0_flate_rsa2048-sha256_u0,D3-CTRL-1,0,True,True,False,41240932,/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-CTRL-1_p16_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf,1,Northbridge University,0
+D3-SH-H1_p1_chromium_std14_i0_flate_rsa2048-sha256_u0,D3-SH-H1,0,True,True,False,14121274,/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-H1_p1_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf,1,FAKEGPA400,638
+D3-SH-H1_p16_chromium_std14_i0_flate_rsa2048-sha256_u0,D3-SH-H1,0,True,True,False,41605417,/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-H1_p16_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf,8,FAKEGPA400,761
+D3-SH-R1_p1_chromium_std14_i0_flate_rsa2048-sha256_u0,D3-SH-R1,0,True,True,False,14056993,/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-R1_p1_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf,1,FAKEGPA400,638
+D3-SH-R1_p16_chromium_std14_i0_flate_rsa2048-sha256_u0,D3-SH-R1,0,True,True,False,41544445,/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-R1_p16_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf,1,FAKEGPA400,638

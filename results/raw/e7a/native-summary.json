@@ -1,0 +1,18 @@
+{
+  "items": 960,
+  "zkpdf_verify_text_accept": 180,
+  "zkpdf_signature_valid": 660,
+  "verifier_fooled_zkpdf": 120,
+  "pdf2_accepted_sanity_failures": 180,
+  "reject_classes": {
+    "accepted": 180,
+    "parse_failure": 180,
+    "signature_failure": 120,
+    "text_not_extracted": 480,
+    "other": 0
+  },
+  "timing_class": "pilot",
+  "loadavg_start": 6.36572265625,
+  "loadavg_end": 6.36572265625,
+  "csv": "/home/andrew/bzd-wt/exp-e7-zkpdf-d3/results/raw/e7a/zkpdf-native.csv"
+}

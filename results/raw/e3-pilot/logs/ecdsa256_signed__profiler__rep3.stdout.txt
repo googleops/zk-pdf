@@ -1,0 +1,24 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/ecdsa256_signed.pdf
+page: 0
+substring: ECDSA P-256 Signed PDF
+offset: 0
+Program executed successfully.
+Substring matches: true
+Message digest hash: 0xeffc0b28be9643a308012aecaf92f4704949a02c3bfe10309649b62a062a76c4
+Signer key hash: 0x09446ab7080e359647bbfc37c4050c074ad06456e99f7daaf8804c6ec8d9961e
+Substring hash: 0xdefc927a1c0242fafb6dac73a73115be6ef017b03a742d879b4f988d9e278191
+Nullifier: 0x5015f92cde7be299075be2c2f8158ad5285f4c838d335c714bccec42b0ab0f25
+Number of cycles: 13358826
+cycle-tracker-report: commit cycles=9456 invocations=1
+cycle-tracker-report: ecdsa-verify cycles=12001143 invocations=1
+cycle-tracker-report: hash-signed-bytes cycles=62626 invocations=1
+cycle-tracker-report: io-read cycles=148354 invocations=1
+cycle-tracker-report: pdf-page-tree cycles=14104 invocations=1
+cycle-tracker-report: pdf-parse-objects cycles=311840 invocations=1
+cycle-tracker-report: sig-byterange-scan cycles=460805 invocations=1
+cycle-tracker-report: sig-cms-parse cycles=229889 invocations=1
+cycle-tracker-report: sig-pubkey-encode cycles=11145 invocations=1
+cycle-tracker-report: text-decode cycles=6222 invocations=1
+cycle-tracker-report: text-fonts-page cycles=6246 invocations=1
+cycle-tracker-report: text-tokenize cycles=6964 invocations=1
+cycle-tracker-report: verify-total cycles=13194782 invocations=1

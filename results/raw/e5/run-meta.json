@@ -1,0 +1,61 @@
+{
+  "args": {
+    "jobs": 8,
+    "timeout": 300,
+    "limit": 0,
+    "resume": false,
+    "tag": ""
+  },
+  "host": {
+    "host": "mtlfk-Aplha",
+    "cpu_model": "AMD Ryzen Threadripper 3960X 24-Core Processor",
+    "cores": 48,
+    "ram_gb": 126,
+    "os": "Ubuntu 24.04.2 LTS kernel 7.0.0-38-generic",
+    "timestamp": "2026-11-29T01:49:10Z",
+    "git_commit": "59acccdd0d283771469543a0e4e41df889d29e1e",
+    "toolchain_versions": "spdf-native (git 59acccdd0d28); pdftotext version 24.02.0; mutool version 1.28.6; python 3.12.3",
+    "system": "spdf-native text --page 1 | pdftotext -f 1 -l 1 | mutool draw -F txt page 1",
+    "concurrent_load": "1min=1.69; python3=75.0%,herdr=8.5%,omp=6.1%,herdr=4.4%,omp=3.9%,SRBMiner-MULTI=2.4%; mem_available=120GiB",
+    "experiment": "e5-differential",
+    "config": "page1-text",
+    "repetition": 1
+  },
+  "start_load": {
+    "loadavg_1_5_15": [
+      "1.69",
+      "1.89",
+      "1.82"
+    ],
+    "top_cpu": [
+      "python3=75.0%",
+      "herdr=8.5%",
+      "omp=6.1%",
+      "herdr=4.4%",
+      "omp=3.9%",
+      "SRBMiner-MULTI=2.4%"
+    ],
+    "mem_available_gb": 120
+  },
+  "end_load": {
+    "loadavg_1_5_15": [
+      "2.93",
+      "2.26",
+      "1.96"
+    ],
+    "top_cpu": [
+      "ps=100%",
+      "python3=97.6%",
+      "herdr=8.5%",
+      "omp=6.2%",
+      "herdr=4.4%",
+      "omp=3.8%"
+    ],
+    "mem_available_gb": 119
+  },
+  "corpus_rows": 3376,
+  "processed": 3376,
+  "texts_stored": 536,
+  "elapsed_s": 62.7,
+  "pins": "experiments/e5/PINS.md"
+}

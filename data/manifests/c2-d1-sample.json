@@ -1,0 +1,109 @@
+{
+ "seed": 20261128,
+ "n": 300,
+ "strata": {
+  "chromium|flate|rsa2048-sha1": 13,
+  "chromium|flate|rsa2048-sha256": 13,
+  "chromium|flate|rsa3072-sha256": 13,
+  "chromium|flate|rsa4096-sha256": 13,
+  "chromium|none|rsa2048-sha1": 13,
+  "chromium|none|rsa2048-sha256": 13,
+  "chromium|none|rsa3072-sha256": 13,
+  "chromium|none|rsa4096-sha256": 13,
+  "latex|flate|rsa2048-sha1": 13,
+  "latex|flate|rsa2048-sha256": 13,
+  "latex|flate|rsa3072-sha256": 13,
+  "latex|flate|rsa4096-sha256": 13,
+  "latex|none|rsa2048-sha1": 12,
+  "latex|none|rsa2048-sha256": 12,
+  "latex|none|rsa3072-sha256": 12,
+  "latex|none|rsa4096-sha256": 12,
+  "libreoffice|flate|rsa2048-sha1": 12,
+  "libreoffice|flate|rsa2048-sha256": 12,
+  "libreoffice|flate|rsa3072-sha256": 12,
+  "libreoffice|flate|rsa4096-sha256": 12,
+  "libreoffice|none|rsa2048-sha1": 12,
+  "libreoffice|none|rsa2048-sha256": 12,
+  "libreoffice|none|rsa3072-sha256": 12,
+  "libreoffice|none|rsa4096-sha256": 12
+ },
+ "coverage": {
+  "pages": {
+   "1": 61,
+   "16": 59,
+   "2": 49,
+   "4": 72,
+   "8": 59
+  },
+  "producer": {
+   "chromium": 104,
+   "latex": 100,
+   "libreoffice": 96
+  },
+  "fonts": {
+   "full": 86,
+   "std14": 112,
+   "subset": 102
+  },
+  "images": {
+   "0": 116,
+   "1": 91,
+   "5": 93
+  },
+  "compression": {
+   "flate": 152,
+   "none": 148
+  },
+  "key": {
+   "rsa2048-sha1": 75,
+   "rsa2048-sha256": 75,
+   "rsa3072-sha256": 75,
+   "rsa4096-sha256": 75
+  },
+  "updates": {
+   "0": 114,
+   "1": 94,
+   "3": 92
+  }
+ },
+ "repairs": [],
+ "levels": {
+  "pages": [
+   "1",
+   "2",
+   "4",
+   "8",
+   "16"
+  ],
+  "producer": [
+   "latex",
+   "chromium",
+   "libreoffice"
+  ],
+  "fonts": [
+   "full",
+   "std14",
+   "subset"
+  ],
+  "images": [
+   "0",
+   "1",
+   "5"
+  ],
+  "compression": [
+   "none",
+   "flate"
+  ],
+  "key": [
+   "rsa2048-sha1",
+   "rsa2048-sha256",
+   "rsa3072-sha256",
+   "rsa4096-sha256"
+  ],
+  "updates": [
+   "0",
+   "1",
+   "3"
+  ]
+ }
+}

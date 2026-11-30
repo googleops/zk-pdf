@@ -1,0 +1,22 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/data/generated/e3-pilot/p07.pdf
+page: 0
+substring: Pilot transcript p07
+offset: 0
+Program executed successfully.
+Substring matches: false
+Message digest hash: 0x0000000000000000000000000000000000000000000000000000000000000000
+Signer key hash: 0x0000000000000000000000000000000000000000000000000000000000000000
+Substring hash: 0x0000000000000000000000000000000000000000000000000000000000000000
+Nullifier: 0x0000000000000000000000000000000000000000000000000000000000000000
+Number of cycles: 54480221
+cycle-tracker-report: commit cycles=9472 invocations=1
+cycle-tracker-report: hash-signed-bytes cycles=20674135 invocations=1
+cycle-tracker-report: io-read cycles=5598828 invocations=1
+cycle-tracker-report: pdf-page-tree cycles=6855 invocations=1
+cycle-tracker-report: pdf-parse-objects cycles=851149 invocations=1
+cycle-tracker-report: rsa-pubkey cycles=7409 invocations=1
+cycle-tracker-report: rsa-verify cycles=9919454 invocations=1
+cycle-tracker-report: sig-byterange-scan cycles=17073858 invocations=1
+cycle-tracker-report: sig-cms-parse cycles=276594 invocations=1
+cycle-tracker-report: sig-pubkey-encode cycles=28524 invocations=1
+cycle-tracker-report: verify-total cycles=48865714 invocations=1

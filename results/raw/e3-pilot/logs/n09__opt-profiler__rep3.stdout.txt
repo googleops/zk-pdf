@@ -1,0 +1,28 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/data/generated/e3-pilot-zkpdf/n09.pdf
+page: 0
+substring: Pilot transcript n09
+offset: 0
+Program executed successfully.
+Substring matches: true
+Message digest hash: 0xdd662506ecacfd84c38298ea754c7039fa3011152606da364461662fb5cae337
+Signer key hash: 0x43c40305bb347930062a48a486c9050567efc10cf2731a275b5f4915410817f7
+Substring hash: 0xf05a87bf33e57ca11382caf5fa2c28875eccfa3d8c9a8889dc72e7efd41c6302
+Nullifier: 0xc42d71b5078146d770b11403300b596567a673f4a40abe154ebac7be0e6aa103
+Number of cycles: 4821104
+cycle-tracker-report: commit cycles=2333 invocations=1
+cycle-tracker-report: hash-signed-bytes cycles=157029 invocations=1
+cycle-tracker-report: inflate-content cycles=60142 invocations=1
+cycle-tracker-report: inflate-font cycles=73030 invocations=1
+cycle-tracker-report: io-read cycles=492972 invocations=1
+cycle-tracker-report: pdf-page-tree cycles=378521 invocations=1
+cycle-tracker-report: pdf-parse-objects cycles=260213 invocations=1
+cycle-tracker-report: rsa-pubkey cycles=7409 invocations=1
+cycle-tracker-report: rsa-verify cycles=972069 invocations=1
+cycle-tracker-report: sig-byterange-scan cycles=1776378 invocations=1
+cycle-tracker-report: sig-cms-parse cycles=258897 invocations=1
+cycle-tracker-report: sig-pubkey-encode cycles=28553 invocations=1
+cycle-tracker-report: text-cmap-parse cycles=169714 invocations=1
+cycle-tracker-report: text-decode cycles=310563 invocations=1
+cycle-tracker-report: text-fonts-page cycles=309341 invocations=1
+cycle-tracker-report: text-tokenize cycles=60097 invocations=1
+cycle-tracker-report: verify-total cycles=4323258 invocations=1

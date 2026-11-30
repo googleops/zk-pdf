@@ -1,0 +1,5 @@
+target/
+spdf/elf/
+**/__pycache__/
+*.pyc
+.pytest_cache/

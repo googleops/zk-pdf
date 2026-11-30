@@ -1,0 +1,11 @@
+pdf_path: /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-CTRL-1_p1_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf3.pdf
+page: 0
+substring: Northbridge University
+offset: 0
+Program executed successfully.
+Substring matches: true
+Message digest hash: 0x2425259e0565f38636b397aaf244356dc192b076ea0216cd213da84b3c95509a
+Signer key hash: 0xad12b7cedbe774d4777ee1236b21e3f7590bd9836a12c1c4c842d84a2b00bd1a
+Substring hash: 0x25118ad29916fcf7a3e0d4bef77fd2443e5e1b2d695831e4b6de3eca876fc873
+Nullifier: 0x821f5f9fc5917fe26db46370f23e531b32c986ae141d38400fb8ea72fc2b401a
+Number of cycles: 13763231

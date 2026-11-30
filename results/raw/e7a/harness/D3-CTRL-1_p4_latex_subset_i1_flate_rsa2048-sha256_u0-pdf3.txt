@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-CTRL-1_p4_latex_subset_i1_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=71981
+verify_and_extract=OK pages=4 signature_valid=true message_digest=4f4b0ae44a8aa0ac4d32a1cf64f78d4051dc96f9af646e0023ef38596738e1cf
+page[0].chars=594
+page[1].chars=689
+page[2].chars=647
+page[3].chars=638
+match_offset=0
+verify_text=OK substring_matches=true signature_valid=true

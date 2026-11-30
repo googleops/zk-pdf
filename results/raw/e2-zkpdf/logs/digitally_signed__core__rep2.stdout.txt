@@ -1,0 +1,24 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/digitally_signed.pdf
+page: 0
+substring: Sample Signed PDF Document
+offset: 0
+2026-11-28T14:13:53.927146Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T14:13:54.232737Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T14:13:54.275515Z  INFO prove_core: clk = 10000000 pc = 0x2261a0
+2026-11-28T14:13:54.618186Z  INFO prove_core: clk = 20000000 pc = 0x28e4e0
+2026-11-28T14:13:55.003746Z  INFO prove_core: clk = 30000000 pc = 0x23f238
+2026-11-28T14:13:55.346847Z  INFO prove_core: clk = 40000000 pc = 0x29eaf4
+2026-11-28T14:13:56.719774Z  INFO prove_core:generate main traces: close time.busy=544ms time.idle=2.33µs index=0
+2026-11-28T14:13:57.064838Z  INFO prove_core: clk = 10000000 pc = 0x2261a0
+2026-11-28T14:14:00.177080Z  INFO prove_core:generate main traces: close time.busy=706ms time.idle=3.13µs index=1
+2026-11-28T14:14:01.981496Z  INFO prove_core: clk = 20000000 pc = 0x28e4e0
+2026-11-28T14:14:04.603228Z  INFO prove_core:generate main traces: close time.busy=565ms time.idle=2.77µs index=2
+2026-11-28T14:15:39.546249Z  INFO prove_core: clk = 30000000 pc = 0x23f238
+2026-11-28T14:15:41.417178Z  INFO prove_core:generate main traces: close time.busy=423ms time.idle=2.93µs index=3
+2026-11-28T14:17:26.024016Z  INFO prove_core:generate main traces: close time.busy=861ms time.idle=4.61µs index=4
+2026-11-28T14:19:02.161760Z  INFO prove_core: clk = 40000000 pc = 0x29eaf4
+2026-11-28T14:19:05.296723Z  INFO prove_core:generate main traces: close time.busy=1.54s time.idle=15.4µs index=5
+2026-11-28T14:24:10.788323Z  INFO prove_core: close time.busy=616s time.idle=1.20s
+Successfully generated proof!
+2026-11-28T14:24:14.539329Z  INFO verify: close time.busy=3.72s time.idle=2.06µs
+Successfully verified proof!

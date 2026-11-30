@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-CTRL-1_p4_libreoffice_std14_i5_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=58493
+verify_and_extract=OK pages=4 signature_valid=true message_digest=b96a1576aa26677c93c9a66d0ae1b7bde2d5d719153c6c8b745c3b1d01a64330
+page[0].chars=642
+page[1].chars=746
+page[2].chars=720
+page[3].chars=729
+match_offset=0
+verify_text=OK substring_matches=true signature_valid=true

@@ -1,0 +1,18 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/ecdsa512_signed.pdf
+page: 0
+substring: Sample Signed PDF Document
+offset: 0
+Program executed successfully.
+Substring matches: false
+Message digest hash: 0x0000000000000000000000000000000000000000000000000000000000000000
+Signer key hash: 0x0000000000000000000000000000000000000000000000000000000000000000
+Substring hash: 0x0000000000000000000000000000000000000000000000000000000000000000
+Nullifier: 0x0000000000000000000000000000000000000000000000000000000000000000
+Number of cycles: 9059537
+cycle-tracker-report: commit cycles=9456 invocations=1
+cycle-tracker-report: ecdsa-verify cycles=9183 invocations=1
+cycle-tracker-report: hash-signed-bytes cycles=3179435 invocations=1
+cycle-tracker-report: io-read cycles=1112682 invocations=1
+cycle-tracker-report: sig-byterange-scan cycles=4464959 invocations=1
+cycle-tracker-report: sig-cms-parse cycles=273402 invocations=1
+cycle-tracker-report: verify-total cycles=7931186 invocations=1

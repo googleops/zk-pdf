@@ -1,0 +1,21 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-CTRL-1_p16_libreoffice_subset_i5_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=1070342
+verify_and_extract=OK pages=16 signature_valid=true message_digest=79a082407cfc6614cdb8d4cde45e815fc2f2cc03e0558207d250dc13e3abf152
+page[0].chars=653
+page[1].chars=724
+page[2].chars=750
+page[3].chars=728
+page[4].chars=735
+page[5].chars=741
+page[6].chars=738
+page[7].chars=726
+page[8].chars=707
+page[9].chars=748
+page[10].chars=712
+page[11].chars=710
+page[12].chars=719
+page[13].chars=740
+page[14].chars=753
+page[15].chars=736
+match_offset=0
+verify_text=OK substring_matches=true signature_valid=true

@@ -1,0 +1,7 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ISA-2_p2_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=15458
+verify_and_extract=OK pages=2 signature_valid=true message_digest=f1a91c4cf37b24e8d0b90c39ff33c23c10c38abf51b68d439fe7911d25108bd8
+page[0].chars=667
+page[1].chars=697
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SWA-1_p8_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=30161
+verify_and_extract=OK pages=8 signature_valid=true message_digest=11f172d0c4c91825e9cc172952ffbb1a7f1eaf8514054461490fca8b55dc4665
+page[0].chars=683
+page[1].chars=747
+page[2].chars=726
+page[3].chars=747
+page[4].chars=725
+page[5].chars=732
+page[6].chars=744
+page[7].chars=745
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

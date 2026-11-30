@@ -1,0 +1,12 @@
+[package]
+name = "e7c-ziren-harness"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+zkpdf-core = { package = "core", path = "../vendor/zkpdf-ziren/pdf-utils/core" }
+extractor = { path = "../vendor/zkpdf-ziren/pdf-utils/extractor" }
+signature-validator = { path = "../vendor/zkpdf-ziren/pdf-utils/signature-validator" }
+
+[profile.release]
+debug = false

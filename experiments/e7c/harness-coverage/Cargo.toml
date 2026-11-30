@@ -1,0 +1,10 @@
+[package]
+name = "e7c-coverage-harness"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ultratokenizer-pdf-evidence = { path = "../vendor/ultratokenizer/proofs/pdf-evidence" }
+
+[profile.release]
+debug = false

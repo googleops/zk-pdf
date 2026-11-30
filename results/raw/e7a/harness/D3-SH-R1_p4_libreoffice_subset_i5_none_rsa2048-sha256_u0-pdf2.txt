@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-R1_p4_libreoffice_subset_i5_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=293484
+verify_and_extract=OK pages=4 signature_valid=true message_digest=84371b50bbf9869553ab4bf35512be5305c97b2f738eb56d413d593ef900630a
+page[0].chars=652
+page[1].chars=716
+page[2].chars=736
+page[3].chars=757
+match_offset=753
+verify_text=OK substring_matches=true signature_valid=true

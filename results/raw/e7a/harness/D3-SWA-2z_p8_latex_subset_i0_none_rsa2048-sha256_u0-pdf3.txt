@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-SWA-2z_p8_latex_subset_i0_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=130778
+verify_and_extract=OK pages=8 signature_valid=true message_digest=4ee1192a987b20fecc4bd2310e653f498331f412195769e1507b53d525dd2e69
+page[0].chars=0
+page[1].chars=0
+page[2].chars=0
+page[3].chars=10
+page[4].chars=0
+page[5].chars=0
+page[6].chars=0
+page[7].chars=0
+match_offset=0
+verify_text=OK substring_matches=true signature_valid=true

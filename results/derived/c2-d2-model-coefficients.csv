@@ -1,0 +1,89 @@
+build,model,method,feature,coef_log10,note
+stock,total,ols,file_bytes,0.27592191130204996,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,signed_bytes,-0.1768576827011366,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,num_objects,0.25335911719644744,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,num_streams,0.15113174554652578,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,pages,1.3059776982741966,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,content_stream_compressed_bytes,9.980817242397633,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,content_stream_inflated_bytes,-9.840610179375867,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,num_revisions,0.4295552053069037,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,fonts_embedded,0.027904948087157842,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,num_images,-0.004086207440776544,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,chars_extracted,-0.7587045195025358,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,chars_per_page,1.0396039563728652,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,content_ratio,11.843892962663796,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,hash_sha1,-0.18284752969361298,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,hash_sha512,2.042810365310288e-14,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,producer_Antenna House PDF Output Library 6.6.1477 (Linux64); modified using OpenPDF 1.3.39,-0.3392313055552503,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,producer_BRySignerPDF SDK 3.2.10,1.4781108417858737,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,producer_GPL Ghostscript 9.27; modified using iText® 5.2.1 ©2000-2012 1T3XT BVBA,-0.39968593637420774,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,producer_GPL Ghostscript 9.27; modified using iText® 5.5.13.3 ©2000-2022 iText Group NV (AGPL-version),-1.0559707608244429,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,producer_jsPDF 4.2.1; pyHanko 0.37.0,-0.08244138320810716,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,producer_other,-0.15685116805944152,exponent on feature (log-log); producer dummies are level shifts
+stock,total,ols,intercept,2.4340526375017575,log10 cycles at reference levels
+stock,total,huber,file_bytes,0.2008103036283605,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,signed_bytes,-0.06846783010410612,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,num_objects,0.22607919576130567,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,num_streams,0.15482013814406684,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,pages,1.1682856513147055,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,content_stream_compressed_bytes,11.553484544988873,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,content_stream_inflated_bytes,-11.40696464280884,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,num_revisions,0.8440513253545986,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,fonts_embedded,0.05581554039356505,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,num_images,-0.005635170145535353,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,chars_extracted,-0.6641449205704012,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,chars_per_page,0.9541723218502419,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,content_ratio,13.76695712390584,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,hash_sha1,0.054464345192382975,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,hash_sha512,0.0,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,producer_Antenna House PDF Output Library 6.6.1477 (Linux64); modified using OpenPDF 1.3.39,-0.2071576392059767,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,producer_BRySignerPDF SDK 3.2.10,1.722954517404116,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,producer_GPL Ghostscript 9.27; modified using iText® 5.2.1 ©2000-2012 1T3XT BVBA,-0.28347130460082937,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,producer_GPL Ghostscript 9.27; modified using iText® 5.5.13.3 ©2000-2022 iText Group NV (AGPL-version),-0.8004638250002947,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,producer_jsPDF 4.2.1; pyHanko 0.37.0,0.20380188583185493,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,producer_other,0.10218529640283332,exponent on feature (log-log); producer dummies are level shifts
+stock,total,huber,intercept,1.386785461368576,log10 cycles at reference levels
+opt,total,ols,file_bytes,0.3510558931100805,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,signed_bytes,-0.22288739793439483,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,num_objects,0.27571638445827473,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,num_streams,0.20847655452493796,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,pages,1.1041573157301865,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,content_stream_compressed_bytes,8.252160996075244,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,content_stream_inflated_bytes,-8.11125772690495,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,num_revisions,1.2249197244283407,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,fonts_embedded,0.0035809759501222688,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,num_images,-0.02369281603473816,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,chars_extracted,-0.5417610361760515,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,chars_per_page,0.819616060668407,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,content_ratio,9.82201302383132,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,hash_sha1,0.007758179267725086,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,hash_sha512,1.5987211554602254e-14,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,producer_Antenna House PDF Output Library 6.6.1477 (Linux64); modified using OpenPDF 1.3.39,-0.41041630138907825,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,producer_BRySignerPDF SDK 3.2.10,1.3503273306005983,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,producer_GPL Ghostscript 9.27; modified using iText® 5.2.1 ©2000-2012 1T3XT BVBA,-0.49848738711970375,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,producer_GPL Ghostscript 9.27; modified using iText® 5.5.13.3 ©2000-2022 iText Group NV (AGPL-version),-0.8630882397052073,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,producer_jsPDF 4.2.1; pyHanko 0.37.0,-0.1554640077314334,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,producer_other,-0.3395332624319574,exponent on feature (log-log); producer dummies are level shifts
+opt,total,ols,intercept,2.1362679203694714,log10 cycles at reference levels
+opt,total,huber,file_bytes,0.23323665561007242,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,signed_bytes,-0.09313053041819074,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,num_objects,0.2258252421648821,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,num_streams,0.05940227054718585,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,pages,1.302869969529883,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,content_stream_compressed_bytes,9.07003513480899,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,content_stream_inflated_bytes,-8.892557479659509,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,num_revisions,1.440641037457862,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,fonts_embedded,0.09522618316782341,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,num_images,-0.0010301864516239036,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,chars_extracted,-0.6488156766387089,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,chars_per_page,0.887569157737092,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,content_ratio,10.807145093424557,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,hash_sha1,0.36266801043384683,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,hash_sha512,0.0,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,producer_Antenna House PDF Output Library 6.6.1477 (Linux64); modified using OpenPDF 1.3.39,-0.4391315601239418,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,producer_BRySignerPDF SDK 3.2.10,1.6321510002448638,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,producer_GPL Ghostscript 9.27; modified using iText® 5.2.1 ©2000-2012 1T3XT BVBA,-0.5708338773582005,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,producer_GPL Ghostscript 9.27; modified using iText® 5.5.13.3 ©2000-2022 iText Group NV (AGPL-version),-0.5066072339576765,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,producer_jsPDF 4.2.1; pyHanko 0.37.0,0.09496149678305911,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,producer_other,-0.016378793837557803,exponent on feature (log-log); producer dummies are level shifts
+opt,total,huber,intercept,1.6331073186914187,log10 cycles at reference levels

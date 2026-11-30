@@ -1,0 +1,17 @@
+corpus,doc_id,sha256,file_bytes,size_bin5,page,substring
+D1,p2_libreoffice_std14_i0_none_rsa4096-sha256_u0,0322947bd205fb93f21ce848efb2a49c45bb9cfe0575d69edfa6c28e08416143,20177,<32 KiB,1,Northbridge University
+D1,p4_libreoffice_std14_i0_none_rsa2048-sha256_u1,00489c340ffe7ebb234746801c05a8c33f802232d9cb91cdc05e40ab5206a072,30357,<32 KiB,1,Northbridge University
+D1,p16_chromium_std14_i1_flate_rsa2048-sha1_u1,03bc9074549d99b826f43f980b6e858ecbdfb6fdb245e46d20c512d4a59ca948,64538,32-128 KiB,1,Northbridge University
+D1,p2_libreoffice_subset_i0_flate_rsa2048-sha256_u0,06616604b2e934b536acfb71ec82506dab469770c31c89dc6aa531379255607c,106571,32-128 KiB,1,Northbridge University
+D1,p16_latex_std14_i1_none_rsa3072-sha256_u0,04c37c2ffe0eb5abbf4b81a4f76904045d342909e2185e9e8f62cd37409a5b5a,227825,128-512 KiB,1,Northbridge University
+D1,p2_libreoffice_full_i5_none_rsa3072-sha256_u0,08b2894ede44a18d76c4f3cdfa32d951ffd69d95ccc125598a24224fe201e458,511241,128-512 KiB,1,Northbridge University
+D1,p1_libreoffice_subset_i5_none_rsa2048-sha1_u0,096f08c01379a3a79bd41bb39ccf8e81f91385e54485178a4d96a122fc139f7d,533021,512-2048 KiB,1,Northbridge University
+D1,p1_chromium_full_i1_flate_rsa3072-sha256_u3,0019fabb95c935b7c8e1859132ca4dda7a07c21c8a67cd3fa64e8f688cac8724,689877,512-2048 KiB,1,Northbridge University
+D1,p8_chromium_full_i5_none_rsa2048-sha256_u0,2557451c7cf6d41a4ec508fc6fd061ce8c5b7207a24fd8a1e94efcbd12df7040,2310463,>=2048 KiB,1,Northbridge University
+D1,p16_chromium_full_i5_none_rsa4096-sha256_u3,4ffaa44463e8fbd943baf54c064f8a43cdeb562a038a4562f4ab289c250e9d3f,2662315,>=2048 KiB,1,Northbridge University
+D2,d2-id-bakamla-1420d00b8381,15fc534ffbbbcd1fb7df65381ba8ef8b2a7ebf60eafd57ab19caa27f897663da,227288,128-512 KiB,1,KEPALA BADAN KEAMANAN LAUT
+D2,d2-boe-5d0bd51fab6b,04f912612834ea83a0a18dc433678ff5bdae83e25a4ea4833ecfbdc2df17b191,278024,128-512 KiB,1,III. OTRAS DISPOSICIONES
+D2,d2-br-sao-luis-7d59477e0986,03742fe574c39d9b761abb61a63f6ceb52d07e9f54b8f41602ff47429ebee25a,1087487,512-2048 KiB,1,SÃO LUÍS/MA * SEGUNDA * 26 DE OU
+D2,d2-br-presidente-prudente-f57037b7cc97,0e4c4ea058a7842f49deda3b002923eccf4855d7ab50cbfa2a6214e54abc835a,2026069,512-2048 KiB,2,Assinado digitalmente por RAPHAE
+D2,d2-br-dioes-f55cb7290deb,00e56a6e8f424ed4c1ca32f93182095fe4b7e1f94da7ddf0b347763d4bca3311,2104312,>=2048 KiB,1,"lnformaçiio com t, .. nspar<inci"
+D2,d2-br-presidente-prudente-dbcb11fb8720,079f82d95740a8846fc2bc3558cbded6a8c730eaaba3cf41867632ad43b8dd28,2705820,>=2048 KiB,2,Assinado digitalmente por RAPHAE

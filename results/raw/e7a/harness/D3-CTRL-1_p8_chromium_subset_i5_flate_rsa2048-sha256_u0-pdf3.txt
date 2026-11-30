@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-CTRL-1_p8_chromium_subset_i5_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=324495
+verify_and_extract=OK pages=8 signature_valid=true message_digest=228418da578faeca5fd552ccfab0323bde4cd76970673a717c32e741f45e0a37
+page[0].chars=653
+page[1].chars=744
+page[2].chars=702
+page[3].chars=722
+page[4].chars=736
+page[5].chars=721
+page[6].chars=735
+page[7].chars=751
+match_offset=0
+verify_text=OK substring_matches=true signature_valid=true

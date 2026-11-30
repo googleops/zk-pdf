@@ -1,0 +1,42 @@
+{
+ "start": {
+  "timestamp": "2026-11-29T03:14:48+00:00",
+  "mem_available_gib": 111.48,
+  "loadavg1": 9.95,
+  "loadavg5": 13.68,
+  "loadavg15": 9.69,
+  "heavy_processes": [
+   "204922:omp:omp --cwd /home/andrew/bzd-wt/exp-h3-efficiency --model opencode-go/deepseek-v4.1-flash",
+   "205246:omp:omp --cwd /home/andrew/bzd-wt/docs-paper-tooling --model opencode-go/deepseek-v4.1-flash",
+   "276619:omp:/home/andrew/.local/bin/omp __omp_worker_js_eval_process",
+   "318463:python:/home/andrew/miniconda3/bin/python -u /tmp/omp-python-runner-1001/runner-dxo9397dtlzj.py",
+   "414555:time:/usr/bin/time -v -o /home/andrew/bzd-wt/exp-h3-efficiency/experiments/h3/work/times/R-exec-prof-p8_latex_std14_i5_flate_rsa4096-sha256_u3.txt /home/andrew/bzd-w",
+   "414556:spdf:/home/andrew/bzd-wt/exp-h3-efficiency/spdf/target/release/spdf execute --json --pdf /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d1/p8_latex_std1",
+   "414622:time:/usr/bin/time -v -o /home/andrew/bzd-wt/exp-h3-efficiency/experiments/h3/work/times/R-exec-prof-p16_libreoffice_std14_i5_flate_rsa3072-sha256_u3.txt /home/andre",
+   "414623:spdf:/home/andrew/bzd-wt/exp-h3-efficiency/spdf/target/release/spdf execute --json --pdf /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d1/p16_libreoffi",
+   "414681:time:/usr/bin/time -v -o /home/andrew/bzd-wt/exp-h3-efficiency/experiments/h3/work/times/R-exec-prof-p16_libreoffice_std14_i5_flate_rsa2048-sha1_u3.txt /home/andrew/",
+   "414682:spdf:/home/andrew/bzd-wt/exp-h3-efficiency/spdf/target/release/spdf execute --json --pdf /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d1/p16_libreoffi",
+   "414816:time:/usr/bin/time -v -o /home/andrew/bzd-wt/exp-h3-efficiency/experiments/h3/work/times/R-exec-prof-p16_libreoffice_std14_i0_none_rsa3072-sha256_u1.txt /home/andrew",
+   "414817:spdf:/home/andrew/bzd-wt/exp-h3-efficiency/spdf/target/release/spdf execute --json --pdf /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d1/p16_libreoffi",
+   "414878:time:/usr/bin/time -v -o /home/andrew/bzd-wt/exp-h3-efficiency/experiments/h3/work/times/R-exec-prof-p2_libreoffice_full_i0_none_rsa4096-sha256_u1.txt /home/andrew/b",
+   "414879:spdf:/home/andrew/bzd-wt/exp-h3-efficiency/spdf/target/release/spdf execute --json --pdf /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d1/p2_libreoffic",
+   "414886:time:/usr/bin/time -v -o /home/andrew/bzd-wt/exp-h3-efficiency/experiments/h3/work/times/R-exec-prof-p16_libreoffice_full_i0_flate_rsa2048-sha1_u1.txt /home/andrew/b",
+   "414887:spdf:/home/andrew/bzd-wt/exp-h3-efficiency/spdf/target/release/spdf execute --json --pdf /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d1/p16_libreoffi",
+   "415000:time:/usr/bin/time -v -o /home/andrew/bzd-wt/exp-h3-efficiency/experiments/h3/work/times/R-exec-prof-p8_chromium_std14_i5_flate_rsa2048-sha1_u3.txt /home/andrew/bzd-",
+   "415001:spdf:/home/andrew/bzd-wt/exp-h3-efficiency/spdf/target/release/spdf execute --json --pdf /home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d1/p8_chromium_s"
+  ]
+ },
+ "end": {
+  "timestamp": "2026-11-29T03:21:59+00:00",
+  "mem_available_gib": 118.55,
+  "loadavg1": 33.0,
+  "loadavg5": 38.17,
+  "loadavg15": 24.6,
+  "heavy_processes": [
+   "204922:omp:omp --cwd /home/andrew/bzd-wt/exp-h3-efficiency --model opencode-go/deepseek-v4.1-flash",
+   "205246:omp:omp --cwd /home/andrew/bzd-wt/docs-paper-tooling --model opencode-go/deepseek-v4.1-flash",
+   "276619:omp:/home/andrew/.local/bin/omp __omp_worker_js_eval_process",
+   "318463:python:/home/andrew/miniconda3/bin/python -u /tmp/omp-python-runner-1001/runner-dxo9397dtlzj.py"
+  ]
+ }
+}

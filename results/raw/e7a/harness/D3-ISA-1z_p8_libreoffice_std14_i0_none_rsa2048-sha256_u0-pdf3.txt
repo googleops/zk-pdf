@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-ISA-1z_p8_libreoffice_std14_i0_none_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=49121
+verify_and_extract=OK pages=8 signature_valid=true message_digest=5884af987ce371bc0a891f7c5b7cf3ecaa94fdc62cd9892b2d3dc90770a1bc5d
+page[0].chars=638
+page[1].chars=708
+page[2].chars=708
+page[3].chars=719
+page[4].chars=724
+page[5].chars=733
+page[6].chars=703
+page[7].chars=723
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

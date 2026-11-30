@@ -1,0 +1,21 @@
+file=/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-ISA-1z_p16_chromium_subset_i5_flate_rsa2048-sha256_u0/pdf3.pdf
+file_bytes=559959
+verify_and_extract=OK pages=16 signature_valid=true message_digest=d1ab6148c0ec72342bd87f9b0fa42165c75ea152f5519e2c1596537094401cab
+page[0].chars=676
+page[1].chars=722
+page[2].chars=735
+page[3].chars=762
+page[4].chars=736
+page[5].chars=716
+page[6].chars=726
+page[7].chars=731
+page[8].chars=731
+page[9].chars=747
+page[10].chars=739
+page[11].chars=730
+page[12].chars=743
+page[13].chars=738
+page[14].chars=718
+page[15].chars=760
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

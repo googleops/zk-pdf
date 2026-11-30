@@ -1,0 +1,11 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/data/generated/e3-pilot-zkpdf/n10.pdf
+page: 0
+substring: Pilot transcript n10
+offset: 0
+Program executed successfully.
+Substring matches: true
+Message digest hash: 0xd61c3811caa18ec00fc43cb6ed7b9f3cb399ed7439775e56632683c5bb2c62f9
+Signer key hash: 0x306ec3bfdfb655c87fd2a7e50d46a01e30f85aac635f508babbd036c6788f38d
+Substring hash: 0xea00e4a1c414d23c2a09ccfe8f50fc44f4603baedc694aaa7ed7a87e8e31f4c6
+Nullifier: 0x832dc851e0a721d6a6aaa8af86bdc67c24d9bbaa71697d3d8b2340a5441824ab
+Number of cycles: 23718507

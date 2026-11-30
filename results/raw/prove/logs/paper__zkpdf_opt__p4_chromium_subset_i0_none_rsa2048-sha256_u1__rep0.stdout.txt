@@ -1,0 +1,5 @@
+pdf_path: /home/andrew/bzd-wt/data-p2-d1-generator/data/generated/d1/p4_chromium_subset_i0_none_rsa2048-sha256_u1.pdf
+page: 0
+substring: Northbridge University
+offset: 0
+{"cycles":42368067,"proof_bytes":1477354,"prove_s":1006.244974972,"verify_s":0.097650371}

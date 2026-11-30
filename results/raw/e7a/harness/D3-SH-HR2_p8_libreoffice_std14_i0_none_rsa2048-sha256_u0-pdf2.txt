@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-HR2_p8_libreoffice_std14_i0_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=27257
+verify_and_extract=OK pages=8 signature_valid=true message_digest=c538be9020a142f5e3a7d0c436e920db0db3fbf2a8b403feec5d74b1eb1932b4
+page[0].chars=638
+page[1].chars=708
+page[2].chars=708
+page[3].chars=719
+page[4].chars=724
+page[5].chars=733
+page[6].chars=703
+page[7].chars=723
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

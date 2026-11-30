@@ -1,0 +1,13 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ISA-3_p8_latex_subset_i0_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=127477
+verify_and_extract=OK pages=8 signature_valid=true message_digest=2345ec2ef0e47bf6662c26dfc8fb77e85bea7bcbde9eaf777194df76268b4395
+page[0].chars=604
+page[1].chars=659
+page[2].chars=674
+page[3].chars=666
+page[4].chars=678
+page[5].chars=640
+page[6].chars=661
+page[7].chars=661
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

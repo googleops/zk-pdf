@@ -1,0 +1,6 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ORPHAN-1_p1_libreoffice_subset_i0_flate_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=77113
+verify_and_extract=OK pages=1 signature_valid=true message_digest=86514e6ac76f129548b8c01b736c85f7358e30888dcfe2278d40f23d29b86f71
+page[0].chars=663
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

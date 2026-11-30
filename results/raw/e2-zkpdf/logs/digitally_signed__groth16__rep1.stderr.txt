@@ -1,0 +1,7 @@
+stderr: WARNING: Using insecure random number generator.
+stderr: WARNING: Using insecure random number generator.
+[sp1] groth16 circuit artifacts already seem to exist at /home/andrew/.sp1/circuits/groth16/v5.0.0. if you want to re-download them, delete the directory
+
+thread 'main' panicked at /home/andrew/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/sp1-recursion-gnark-ffi-5.0.0/src/ffi/docker.rs:29:9:
+Failed to run `docker info`. Please ensure that docker is installed and running.
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

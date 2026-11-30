@@ -1,0 +1,9 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-ISA-3_p4_chromium_subset_i1_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=408841
+verify_and_extract=OK pages=4 signature_valid=true message_digest=021242b4a716647603e4e518b2660d2d4d1b605ed5110d8f457e96f7a3e87ecc
+page[0].chars=654
+page[1].chars=730
+page[2].chars=743
+page[3].chars=729
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

@@ -1,0 +1,38 @@
+{
+ "start": {
+  "loadavg1": 52.42,
+  "loadavg5": 51.25,
+  "loadavg15": 53.2,
+  "other_heavy": [
+   "2806887:zkpdf:3650%:37006MB:471s",
+   "2829304:e7e-text-harnes:97%:145MB:0s",
+   "2829261:e7e-text-harnes:96%:427MB:2s",
+   "2828985:e7e-text-harnes:95%:2473MB:12s",
+   "2829229:e7e-text-harnes:94%:896MB:4s",
+   "2829086:e7e-text-harnes:88%:864MB:7s",
+   "2829291:e7e-text-harnes:86%:251MB:1s",
+   "2829186:e7e-text-harnes:86%:817MB:5s",
+   "2828904:e7e-text-harnes:83%:1429MB:15s",
+   "2829259:e7e-text-harnes:81%:364MB:2s"
+  ],
+  "other_cpu_pct_sum": 4992.9
+ },
+ "end": {
+  "loadavg1": 54.74,
+  "loadavg5": 51.78,
+  "loadavg15": 53.36,
+  "other_heavy": [
+   "2806887:zkpdf:3645%:37014MB:479s",
+   "2829622:ps:300%:4MB:0s",
+   "2829620:e7e-text-harnes:133%:13MB:0s",
+   "2829621:e7e-text-harnes:100%:8MB:0s",
+   "2829613:e7e-text-harnes:91%:16MB:0s",
+   "2828985:e7e-text-harnes:88%:3698MB:20s",
+   "2829617:e7e-text-harnes:86%:12MB:0s",
+   "2829427:zkpdf:85%:617MB:5s",
+   "2829445:e7e-text-harnes:84%:670MB:4s",
+   "2829444:e7e-text-harnes:84%:645MB:4s"
+  ],
+  "other_cpu_pct_sum": 5319.3
+ }
+}

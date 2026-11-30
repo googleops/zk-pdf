@@ -1,0 +1,17 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/pades_signed.pdf
+page: 0
+substring: Krótka instrukcja podpisywania dokumentu PDF elektronicznie
+offset: 0
+2026-11-28T15:34:26.161747Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T15:34:26.461993Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T15:34:26.501302Z  INFO prove_core: clk = 10000000 pc = 0x226194
+2026-11-28T15:34:26.824243Z  INFO prove_core: clk = 20000000 pc = 0x27f538
+2026-11-28T15:34:27.225918Z  INFO prove_core: clk = 30000000 pc = 0x281bfc
+2026-11-28T15:34:27.584589Z  INFO prove_core: clk = 40000000 pc = 0x23f250
+2026-11-28T15:34:27.917297Z  INFO prove_core: clk = 50000000 pc = 0x23eff0
+2026-11-28T15:34:28.327864Z  INFO prove_core: clk = 60000000 pc = 0x2a0030
+2026-11-28T15:34:29.026199Z  INFO prove_core:generate main traces: close time.busy=590ms time.idle=2.50µs index=0
+2026-11-28T15:34:29.332919Z  INFO prove_core: clk = 10000000 pc = 0x226194
+2026-11-28T15:34:32.513409Z  INFO prove_core:generate main traces: close time.busy=723ms time.idle=3.17µs index=1
+2026-11-28T15:34:33.862853Z  INFO prove_core: clk = 20000000 pc = 0x27f538
+2026-11-28T15:34:36.346580Z  INFO prove_core:generate main traces: close time.busy=513ms time.idle=2.58µs index=2

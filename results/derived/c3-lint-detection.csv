@@ -1,0 +1,8 @@
+variant,n,off_accept,off_binding_reject,relaxed_flagged,relaxed_detection_eligible,relaxed_detection_all,strict_lint_rejected,strict_detection_eligible,strict_detection_all,relaxed_V1,relaxed_V2,relaxed_V3,relaxed_V4,relaxed_V5,relaxed_V6,relaxed_V7,relaxed_R_LATER_PATH,relaxed_R_MASKED_IMAGE,relaxed_R_PAINTED_BEFORE
+D3-SH-H1,60,60,0,60,60/60,60/60,60,60/60,60/60,0,0,0,0,0,60,0,0,0,0
+D3-SH-H2,60,0,60,0,0/0,0/60,0,0/0,0/60,0,0,0,0,0,0,0,0,0,0
+D3-SH-HR1,60,0,60,0,0/0,0/60,0,0/0,0/60,0,0,0,0,0,0,0,0,0,0
+D3-SH-HR2,60,0,60,0,0/0,0/60,0,0/0,0/60,0,0,0,0,0,0,0,0,0,0
+D3-SH-R1,60,60,0,60,60/60,60/60,60,60/60,60/60,0,0,0,0,0,60,0,0,0,0
+D3-SH-R2,60,0,60,0,0/0,0/60,0,0/0,0/60,0,0,0,0,0,0,0,0,0,0
+ALL,360,120,240,120,120/120,120/360,120,120/120,120/360,0,0,0,0,0,120,0,0,0,0

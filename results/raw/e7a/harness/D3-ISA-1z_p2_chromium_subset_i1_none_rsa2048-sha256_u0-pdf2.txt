@@ -1,0 +1,7 @@
+file=/home/andrew/bzd-wt/data-p3b-d3-adaptive/data/generated/d3/items/D3-ISA-1z_p2_chromium_subset_i1_none_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=323527
+verify_and_extract=OK pages=2 signature_valid=true message_digest=80775c73d3f675f21e62968acc19eece51e73fb70261013c02057ba8b781873e
+page[0].chars=658
+page[1].chars=761
+match_offset=NOT_FOUND
+verify_text=ERR substring_not_in_extracted_text

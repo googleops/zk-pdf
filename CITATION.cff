@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper and this release."
+title: "Revision-Binding Zero-Knowledge Proofs over Legacy-Signed PDF Documents"
+type: software
+authors:
+  - family-names: Miyata
+    given-names: Andrew Febrian
+    affiliation: "Widya Mandala Surabaya Catholic University, Surabaya, Indonesia"
+  - family-names: Subandoro
+    given-names: Philipus Suryo
+    affiliation: "Widya Mandala Surabaya Catholic University, Surabaya, Indonesia"
+  - family-names: Purwanto
+    given-names: Devi Dwi
+    affiliation: "Widya Mandala Surabaya Catholic University, Surabaya, Indonesia"
+  - family-names: Winardi
+    given-names: Slamet
+    affiliation: "Widya Mandala Surabaya Catholic University, Surabaya, Indonesia"
+  - family-names: Gunadhi
+    given-names: Albert
+    affiliation: "Widya Mandala Surabaya Catholic University, Surabaya, Indonesia"
+version: "1.0.1"
+date-released: "2026-11-30"
+license: Apache-2.0
+keywords:
+  - zero-knowledge proof
+  - PDF
+  - PAdES
+  - revision binding
+  - zkVM
+abstract: >-
+  Reference implementation and measurement harnesses for SPDF, a
+  revision-binding zero-knowledge verifier for legacy-signed PAdES PDFs,
+  together with the D1 synthetic corpus, D2/D3 manifests, and the derived
+  results used in the paper.  The D3 attack corpus is withheld until the
+  disclosure period ends; only its SHA-256 manifest is included.

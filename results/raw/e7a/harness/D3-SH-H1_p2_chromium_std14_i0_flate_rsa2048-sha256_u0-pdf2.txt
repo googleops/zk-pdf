@@ -1,0 +1,7 @@
+file=/home/andrew/bzd-wt/data-p3-d3-attack-corpus/data/generated/d3/items/D3-SH-H1_p2_chromium_std14_i0_flate_rsa2048-sha256_u0/pdf2.pdf
+file_bytes=16384
+verify_and_extract=OK pages=2 signature_valid=true message_digest=31e660cca8f809ad884b529f2fe9dd4460e1cbeb5f917f53003c1f7d61259136
+page[0].chars=678
+page[1].chars=697
+match_offset=670
+verify_text=OK substring_matches=true signature_valid=true

@@ -1,0 +1,24 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/pades_signed.pdf
+page: 0
+substring: Krótka instrukcja podpisywania dokumentu PDF elektronicznie
+offset: 0
+2026-11-28T15:25:47.115991Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T15:25:47.418668Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T15:25:47.460018Z  INFO prove_core: clk = 10000000 pc = 0x226194
+2026-11-28T15:25:47.783767Z  INFO prove_core: clk = 20000000 pc = 0x27f538
+2026-11-28T15:25:48.192703Z  INFO prove_core: clk = 30000000 pc = 0x281bfc
+2026-11-28T15:25:48.552146Z  INFO prove_core: clk = 40000000 pc = 0x23f250
+2026-11-28T15:25:48.886710Z  INFO prove_core: clk = 50000000 pc = 0x23eff0
+2026-11-28T15:25:49.294088Z  INFO prove_core: clk = 60000000 pc = 0x2a0030
+2026-11-28T15:25:50.016404Z  INFO prove_core:generate main traces: close time.busy=628ms time.idle=2.60µs index=0
+2026-11-28T15:25:50.504515Z  INFO prove_core: clk = 10000000 pc = 0x226194
+2026-11-28T15:25:54.963309Z  INFO prove_core:generate main traces: close time.busy=1.12s time.idle=3.43µs index=1
+2026-11-28T15:25:56.630501Z  INFO prove_core: clk = 20000000 pc = 0x27f538
+2026-11-28T15:25:59.697125Z  INFO prove_core:generate main traces: close time.busy=541ms time.idle=3.89µs index=2
+2026-11-28T15:28:05.211266Z  INFO prove_core:generate main traces: close time.busy=603ms time.idle=3.15µs index=3
+2026-11-28T15:29:49.099932Z  INFO prove_core: clk = 30000000 pc = 0x281bfc
+2026-11-28T15:29:51.608691Z  INFO prove_core:generate main traces: close time.busy=510ms time.idle=3.25µs index=4
+2026-11-28T15:31:29.859744Z  INFO prove_core: clk = 40000000 pc = 0x23f250
+2026-11-28T15:31:32.004341Z  INFO prove_core:generate main traces: close time.busy=552ms time.idle=3.78µs index=5
+2026-11-28T15:33:12.619702Z  INFO prove_core: clk = 50000000 pc = 0x23eff0
+2026-11-28T15:33:15.075626Z  INFO prove_core:generate main traces: close time.busy=730ms time.idle=6.63µs index=6

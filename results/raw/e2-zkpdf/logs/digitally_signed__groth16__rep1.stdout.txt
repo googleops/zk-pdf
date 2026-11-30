@@ -1,0 +1,29 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/digitally_signed.pdf
+page: 0
+substring: Sample Signed PDF Document
+offset: 0
+Proof System: Groth16
+2026-11-28T12:35:42.945216Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T12:35:43.254230Z  INFO prove_core: clk = 0 pc = 0x2026b8
+2026-11-28T12:35:43.293917Z  INFO prove_core: clk = 10000000 pc = 0x2261a0
+2026-11-28T12:35:43.658093Z  INFO prove_core: clk = 20000000 pc = 0x28e4e0
+2026-11-28T12:35:44.090651Z  INFO prove_core: clk = 30000000 pc = 0x23f238
+2026-11-28T12:35:44.481673Z  INFO prove_core: clk = 40000000 pc = 0x29eaf4
+2026-11-28T12:35:46.880338Z  INFO prove_core:generate main traces: close time.busy=1.03s time.idle=2.01µs index=0
+2026-11-28T12:35:47.288735Z  INFO prove_core: clk = 10000000 pc = 0x2261a0
+2026-11-28T12:35:51.805338Z  INFO prove_core:generate main traces: close time.busy=1.03s time.idle=2.17µs index=1
+2026-11-28T12:35:52.608980Z  INFO prove_core: clk = 20000000 pc = 0x28e4e0
+2026-11-28T12:35:56.723199Z  INFO prove_core:generate main traces: close time.busy=789ms time.idle=2.16µs index=2
+2026-11-28T12:39:13.505271Z  INFO prove_core: clk = 30000000 pc = 0x23f238
+2026-11-28T12:39:15.465213Z  INFO prove_core:generate main traces: close time.busy=456ms time.idle=3.27µs index=3
+2026-11-28T12:41:02.919081Z  INFO prove_core:generate main traces: close time.busy=939ms time.idle=9.99µs index=4
+2026-11-28T12:42:37.645947Z  INFO prove_core: clk = 40000000 pc = 0x29eaf4
+2026-11-28T12:42:41.132646Z  INFO prove_core:generate main traces: close time.busy=1.93s time.idle=2.87µs index=5
+2026-11-28T12:49:05.654291Z  INFO prove_core: close time.busy=801s time.idle=2.16s
+2026-11-28T12:57:07.679851Z  INFO compress: close time.busy=482s time.idle=49.2ms
+2026-11-28T12:57:16.324381Z  INFO shrink:prove_shards: close time.busy=6.90s time.idle=1.99µs
+2026-11-28T12:57:16.390116Z  INFO shrink: close time.busy=8.39s time.idle=2.10µs
+2026-11-28T12:58:17.834797Z  INFO wrap_bn254:prove_shards: close time.busy=44.2s time.idle=2.29µs
+2026-11-28T12:58:17.990597Z  INFO wrap_bn254:verify: close time.busy=156ms time.idle=1.16µs
+2026-11-28T12:58:18.279407Z  INFO wrap_bn254: close time.busy=61.9s time.idle=1.80µs
+2026-11-28T12:58:18.405696Z  INFO wrap_groth16_bn254: close time.busy=126ms time.idle=1.32µs

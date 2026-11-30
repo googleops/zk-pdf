@@ -1,0 +1,11 @@
+pdf_path: /home/andrew/bzd-wt/exp-p1-toolchain-zkpdf-baseline/experiments/p1-zkpdf-baseline/vendor/zkpdf/pdf-utils/sample-pdfs/GST-certificate.pdf
+page: 0
+substring: (Amended)
+offset: 0
+Program executed successfully.
+Substring matches: true
+Message digest hash: 0xbbb393c6f80a5b8faf28bf1f5a6b6314a05b5a19f54b2308976671cd3fe84158
+Signer key hash: 0xaf174c33a4628f49a1106ad829c30415627cf8ea6336ed7411f3c327bc25b64f
+Substring hash: 0x89ea8fec164f576724da5eb5858729dda1aedb1f590503e46dfddf749bf90b2f
+Nullifier: 0xc43ab8a5d220d051129ff89ef5fc88e51e070b7729c63f0be5b4df85cd5e0fc9
+Number of cycles: 17017733

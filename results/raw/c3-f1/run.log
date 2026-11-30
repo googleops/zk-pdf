@@ -1,0 +1,104 @@
+MemAvailable 118 GiB; git 365afde
+Host load: 1min=3.74; `rustc rustc 1.100.1 (20ddd0171 2026-11-25); cargo-prove cargo-prove sp1 (38f0f14 2025-06-02T17:48:38.584704059Z)`.
+
+- `strict` / substring: 2430/3240 accepted (75.00%); rejects {'digest_alg_unsupported': 810}
+- `strict` / field_gpa: 2430/3240 accepted (75.00%); rejects {'digest_alg_unsupported': 810}
+- `legacy-sha1` / substring: 3240/3240 accepted (100.00%)
+- `legacy-sha1` / field_gpa: 3240/3240 accepted (100.00%)
+
+| producer | fonts | accepted/total (legacy-sha1, GPA claim) |
+|---|---|---|
+| chromium | full | 360/360 |
+| chromium | std14 | 360/360 |
+| chromium | subset | 360/360 |
+| latex | full | 360/360 |
+| latex | std14 | 360/360 |
+| latex | subset | 360/360 |
+| libreoffice | full | 360/360 |
+| libreoffice | std14 | 360/360 |
+| libreoffice | subset | 360/360 |
+Items run: 1260.
+
+| variant | n | accepted | rejected | code histogram | expected-code match |
+|---|---:|---:|---:|---|---:|
+| D3-CTRL-1 | 60 | 60 | 0 | {} | 60/60 |
+| D3-ISA-1 | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-ISA-1z | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-ISA-1zz | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-ISA-2 | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-ISA-3 | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-ISA-4 | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-ORPHAN-1 | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-SH-H1 | 60 | 60 | 0 | {} | 60/60 |
+| D3-SH-H1/lint-strict | 60 | 0 | 60 | {'lint_rejected': 60} | 60/60 |
+| D3-SH-H2 | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-SH-HR1 | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-SH-HR2 | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-SH-R1 | 60 | 60 | 0 | {} | 60/60 |
+| D3-SH-R1/lint-strict | 60 | 0 | 60 | {'lint_rejected': 60} | 60/60 |
+| D3-SH-R2 | 60 | 0 | 60 | {'claim_mismatch': 60} | 60/60 |
+| D3-SWA-1 | 60 | 0 | 60 | {'sig_object_not_dict': 60} | 60/60 |
+| D3-SWA-2 | 60 | 0 | 60 | {'byte_range_shape': 60} | 60/60 |
+| D3-SWA-2z | 60 | 0 | 60 | {'byte_range_shape': 60} | 60/60 |
+| D3-USF-1 | 60 | 0 | 60 | {'byte_range_missing': 60} | 60/60 |
+| D3-USF-2 | 60 | 0 | 60 | {'byte_range_shape': 60} | 60/60 |
+Unique documents: 171 (manifest rows 198). Claims come from Poppler's page-1 text (tokens of >= 12 non-space characters).
+Two protocols: **primary** = the first token; **in scope** = the first token that is not annotation-appearance text (annotation appearances are outside `Text(S, p)` by spec §5).
+
+## `strict`
+
+- primary claim: accept 91/171 (53.22%); publisher-weighted 77.48%; claim available 171/171
+- primary reject histogram: {'digest_alg_unsupported': 67, 'annotation_appearance': 10, 'claim_mismatch': 3}
+- in-scope claim: accept **91/136 (66.91%)**; publisher-weighted 85.95%
+- in-scope reject histogram: {'digest_alg_unsupported': 42, 'claim_mismatch': 3}
+
+## `legacy-sha1`
+
+- primary claim: accept 131/171 (76.61%); publisher-weighted 88.74%; claim available 171/171
+- primary reject histogram: {'annotation_appearance': 35, 'claim_mismatch': 5}
+- in-scope claim: accept **131/136 (96.32%)**; publisher-weighted 98.44%
+- in-scope reject histogram: {'claim_mismatch': 5}
+
+## Reject classes by signature profile (legacy-sha1)
+
+| profile | n | accepts | top rejects |
+|---|---:|---:|---|
+| ETSI.CAdES.detached | 40 | 40 |  |
+| adbe.pkcs7.detached | 64 | 51 | annotation_appearance:10, claim_mismatch:3 |
+| adbe.pkcs7.sha1 | 67 | 40 | annotation_appearance:25, claim_mismatch:2 |
+Stratified sample of 40 runs (D1 CTRL, D3 + adaptive, D2 incl. annotations, false rejects and LTV).
+ELF `spdf/elf/spdf-guest` sha256 `50e0f1def1882e691e6021d9bc0a817685e9abfa28d037ec2702793bd7d434db`; executor sp1-sdk (see PINS.md).
+- identical verdicts: **40/40**
+
+
+- cycles: min 880897, median 14285839, max 244122719 (instruction count from the executor report; load-independent)
+MemAvailable at start: 114.8 GiB; workers=8
+  d3 300/1080
+  d3 600/1080
+  d3 900/1080
+d3: 1080 rows -> /home/andrew/bzd-wt/exp-spdf-f1-agl/results/raw/c3-f1/lint/c3-lint-d3-sh.csv
+  d1/substring 1000/9720
+  d1/substring 2000/9720
+  d1/substring 3000/9720
+  d1/substring 4000/9720
+  d1/substring 5000/9720
+  d1/substring 6000/9720
+  d1/substring 7000/9720
+  d1/substring 8000/9720
+  d1/substring 9000/9720
+d1/substring: 9720 rows -> /home/andrew/bzd-wt/exp-spdf-f1-agl/results/raw/c3-f1/lint/c3-lint-d1-substring.csv
+  d1/field_gpa 1000/9720
+  d1/field_gpa 2000/9720
+  d1/field_gpa 3000/9720
+  d1/field_gpa 4000/9720
+  d1/field_gpa 5000/9720
+  d1/field_gpa 6000/9720
+  d1/field_gpa 7000/9720
+  d1/field_gpa 8000/9720
+  d1/field_gpa 9000/9720
+d1/field_gpa: 9720 rows -> /home/andrew/bzd-wt/exp-spdf-f1-agl/results/raw/c3-f1/lint/c3-lint-d1-field-gpa.csv
+  d2 100/408
+  d2 200/408
+  d2 300/408
+  d2 400/408
+d2: 408 rows -> /home/andrew/bzd-wt/exp-spdf-f1-agl/results/raw/c3-f1/lint/c3-lint-d2.csv

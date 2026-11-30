@@ -1,0 +1,3 @@
+system,role,corpus,doc_id,sha256,bytes,size_bin3
+spdf,smoke,D1,p1_chromium_std14_i0_flate_rsa2048-sha256_u0,41a9afa4dcba4e5d5d96fe84a6743ea2802f8ea6edf7d069251f5e5ac45d79f1,13071,10-250KB
+zkpdf_opt,smoke,D1,p1_chromium_std14_i0_flate_rsa2048-sha256_u0,41a9afa4dcba4e5d5d96fe84a6743ea2802f8ea6edf7d069251f5e5ac45d79f1,13071,10-250KB
