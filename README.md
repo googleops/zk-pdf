@@ -34,7 +34,7 @@ Guest ELF SHA-256 values built from this repository:
 | Tag | Guest ELF SHA-256 |
 |---|---|
 | `eltikom-v1.0` | `50e0f1def1882e691e6021d9bc0a817685e9abfa28d037ec2702793bd7d434db` |
-| `eltikom-v1.0.1` | `ELF_SHA_V101` |
+| `eltikom-v1.0.1` | `7e1e8604ed639fc73d69f635752c9839bc298a513f2912b7c205832759f0899e` |
 
 ## Data
 

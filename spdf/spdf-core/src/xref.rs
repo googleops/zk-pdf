@@ -106,7 +106,10 @@ fn classic_entry(s: &[u8], pos: usize) -> Result<Entry> {
             if !c.is_ascii_digit() {
                 return Err(bad());
             }
-            v = v * 10 + (c - b'0') as u32;
+            v = v
+                .checked_mul(10)
+                .and_then(|v| v.checked_add((c - b'0') as u32))
+                .ok_or_else(|| bad())?;
         }
         Ok(v)
     };

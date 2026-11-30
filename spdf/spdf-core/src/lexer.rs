@@ -38,6 +38,20 @@ fn malformed(detail: String) -> Error {
     Error::new(Code::ObjectMalformed, detail)
 }
 
+/// 10^k as an exactly rounded `f64`. Powers up to 10^22 are exactly representable
+/// (5^22 < 2^53); the table keeps the common scale exact, larger exponents fall back to `powi`.
+#[inline]
+fn pow10(k: u32) -> f64 {
+    const EXACT: [f64; 23] = [
+        1.0, 1e1, 1e2, 1e3, 1e4, 1e5, 1e6, 1e7, 1e8, 1e9, 1e10, 1e11, 1e12, 1e13, 1e14, 1e15,
+        1e16, 1e17, 1e18, 1e19, 1e20, 1e21, 1e22,
+    ];
+    match EXACT.get(k as usize) {
+        Some(&p) => p,
+        None => 10f64.powi(k as i32),
+    }
+}
+
 /// An indirect object header + body as it sits in `S`.
 #[derive(Debug, Clone)]
 pub struct RawObject {
@@ -211,25 +225,43 @@ impl<'a> Lexer<'a> {
             }
             return Ok(Object::Int(v));
         }
-        // Real: at most 9 fractional digits of precision (exponent notation is not PDF syntax).
+        // Real (exponent notation is not PDF syntax). At most 18 significant digits fit the
+        // i64 mantissa and cover f64 precision; further integer digits scale the value by a
+        // power of ten, further fractional digits are below f64 precision and are dropped.
         let mut mantissa: i64 = 0;
-        let mut frac_scale: i64 = 1;
+        let mut sig_digits: u32 = 0;
+        let mut int_scale: u32 = 0;
+        let mut frac_digits: u32 = 0;
         let mut seen_dot = false;
         for &c in &d[start..p] {
             if c == b'.' {
                 seen_dot = true;
             } else if c.is_ascii_digit() {
-                if seen_dot {
-                    if frac_scale < 1_000_000_000 {
-                        mantissa = mantissa * 10 + (c - b'0') as i64;
-                        frac_scale *= 10;
+                let digit = (c - b'0') as i64;
+                if !seen_dot {
+                    if sig_digits < 18 && (sig_digits > 0 || digit != 0) {
+                        mantissa = mantissa * 10 + digit;
+                        sig_digits += 1;
+                    } else if sig_digits > 0 {
+                        int_scale += 1;
                     }
-                } else {
-                    mantissa = mantissa * 10 + (c - b'0') as i64;
+                } else if sig_digits < 18 && (sig_digits > 0 || digit != 0) {
+                    mantissa = mantissa * 10 + digit;
+                    sig_digits += 1;
+                    frac_digits += 1;
+                } else if sig_digits == 0 {
+                    // A leading fractional zero only positions the decimal point.
+                    frac_digits += 1;
                 }
             }
         }
-        let mut value = mantissa as f64 / frac_scale as f64;
+        let mut value = mantissa as f64;
+        let exp = int_scale as i64 - frac_digits as i64;
+        if exp > 0 {
+            value *= pow10(exp as u32);
+        } else if exp < 0 {
+            value /= pow10(exp.unsigned_abs() as u32);
+        }
         if d[start] == b'-' {
             value = -value;
         }

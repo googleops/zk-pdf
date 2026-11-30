@@ -405,7 +405,13 @@ pub const fn oid_content(s: &str) -> ([u8; 32], usize) {
             if d < b'0' || d > b'9' {
                 panic!("oid: expected a digit");
             }
-            v = v * 10 + (d - b'0') as u32;
+            v = match v.checked_mul(10) {
+                Some(v) => match v.checked_add((d - b'0') as u32) {
+                    Some(v) => v,
+                    None => panic!("oid: arc overflow"),
+                },
+                None => panic!("oid: arc overflow"),
+            };
             i += 1;
             digits += 1;
         }
